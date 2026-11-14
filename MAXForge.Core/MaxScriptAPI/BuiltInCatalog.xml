@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <MaxScriptApiCatalog formatVersion="2">
   <Symbols>
     <ApiSymbol>
@@ -633,6 +633,388 @@
         </ApiEvidence>
       </Evidence>
       <Origin>BuiltIn</Origin>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:checkbox.changed</Id>
+      <Name>changed</Name><Owner>checkbox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the changed event for checkbox.</Description><Signature>on &lt;checkbox&gt; changed state do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>state</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>checkbox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-D23A42EA-7B69-4DEF-9D6E-C6C85F884268.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-D23A42EA-7B69-4DEF-9D6E-C6C85F884268.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:checkbox.rightclick</Id>
+      <Name>rightClick</Name><Owner>checkbox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightClick event for checkbox.</Description><Signature>on &lt;checkbox&gt; rightClick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>checkbox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-D23A42EA-7B69-4DEF-9D6E-C6C85F884268.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-D23A42EA-7B69-4DEF-9D6E-C6C85F884268.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 2010.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:checkbutton.changed</Id>
+      <Name>changed</Name><Owner>checkbutton</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the changed event for checkbutton.</Description><Signature>on &lt;checkbutton&gt; changed state do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>state</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>checkbutton</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-084BC777-9353-455E-A869-9F5C514E0CE6.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-084BC777-9353-455E-A869-9F5C514E0CE6.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:checkbutton.rightclick</Id>
+      <Name>rightclick</Name><Owner>checkbutton</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightclick event for checkbutton.</Description><Signature>on &lt;checkbutton&gt; rightclick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>checkbutton</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-084BC777-9353-455E-A869-9F5C514E0CE6.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-084BC777-9353-455E-A869-9F5C514E0CE6.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 8.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:edittext.changed</Id>
+      <Name>changed</Name><Owner>edittext</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the changed event for edittext.</Description><Signature>on &lt;edittext&gt; changed text do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>text</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>edittext</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-FC73C160-735C-4F65-A71D-722D63BBB591.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-FC73C160-735C-4F65-A71D-722D63BBB591.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:edittext.entered</Id>
+      <Name>entered</Name><Owner>edittext</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the entered event for edittext.</Description><Signature>on &lt;edittext&gt; entered text do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>text</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>edittext</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-FC73C160-735C-4F65-A71D-722D63BBB591.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-FC73C160-735C-4F65-A71D-722D63BBB591.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:spinner.changed</Id>
+      <Name>changed</Name><Owner>spinner</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the changed event for spinner.</Description><Signature>on &lt;spinner&gt; changed value [inSpin] do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>value</Name><Optional>false</Optional></ApiParameter><ApiParameter><Name>inSpin</Name><Optional>true</Optional></ApiParameter></Parameters><ApplicableTypes><string>spinner</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-411DB273-7B74-4FD7-89E9-B74B9CED102B.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-411DB273-7B74-4FD7-89E9-B74B9CED102B.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Optional parameters require 3ds Max 8 or later; generated handlers omit them.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:spinner.entered</Id>
+      <Name>entered</Name><Owner>spinner</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the entered event for spinner.</Description><Signature>on &lt;spinner&gt; entered [inSpin] [inCancel] do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>inSpin</Name><Optional>true</Optional></ApiParameter><ApiParameter><Name>inCancel</Name><Optional>true</Optional></ApiParameter></Parameters><ApplicableTypes><string>spinner</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-411DB273-7B74-4FD7-89E9-B74B9CED102B.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-411DB273-7B74-4FD7-89E9-B74B9CED102B.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Optional parameters require 3ds Max 8 or later; generated handlers omit them.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:spinner.buttondown</Id>
+      <Name>buttondown</Name><Owner>spinner</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the buttondown event for spinner.</Description><Signature>on &lt;spinner&gt; buttondown do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>spinner</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-411DB273-7B74-4FD7-89E9-B74B9CED102B.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-411DB273-7B74-4FD7-89E9-B74B9CED102B.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:spinner.buttonup</Id>
+      <Name>buttonup</Name><Owner>spinner</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the buttonup event for spinner.</Description><Signature>on &lt;spinner&gt; buttonup [inCancel] do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>inCancel</Name><Optional>true</Optional></ApiParameter></Parameters><ApplicableTypes><string>spinner</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-411DB273-7B74-4FD7-89E9-B74B9CED102B.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-411DB273-7B74-4FD7-89E9-B74B9CED102B.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Optional parameters require 3ds Max 8 or later; generated handlers omit them.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:slider.changed</Id>
+      <Name>changed</Name><Owner>slider</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the changed event for slider.</Description><Signature>on &lt;slider&gt; changed value do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>value</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>slider</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-B674277E-596E-4469-BA45-2AE8F071D975.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-B674277E-596E-4469-BA45-2AE8F071D975.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:slider.buttondown</Id>
+      <Name>buttondown</Name><Owner>slider</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the buttondown event for slider.</Description><Signature>on &lt;slider&gt; buttondown do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>slider</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-B674277E-596E-4469-BA45-2AE8F071D975.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-B674277E-596E-4469-BA45-2AE8F071D975.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:slider.buttonup</Id>
+      <Name>buttonup</Name><Owner>slider</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the buttonup event for slider.</Description><Signature>on &lt;slider&gt; buttonup do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>slider</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-B674277E-596E-4469-BA45-2AE8F071D975.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-B674277E-596E-4469-BA45-2AE8F071D975.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:slider.rightclick</Id>
+      <Name>rightClick</Name><Owner>slider</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightClick event for slider.</Description><Signature>on &lt;slider&gt; rightClick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>slider</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-B674277E-596E-4469-BA45-2AE8F071D975.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-B674277E-596E-4469-BA45-2AE8F071D975.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 2010.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:pickbutton.picked</Id>
+      <Name>picked</Name><Owner>pickbutton</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the picked event for pickbutton.</Description><Signature>on &lt;pickbutton&gt; picked node do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>node</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>pickbutton</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-CE0FD5F8-61D6-4B61-AB86-D2176CEE990B.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-CE0FD5F8-61D6-4B61-AB86-D2176CEE990B.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:pickbutton.rightclick</Id>
+      <Name>rightclick</Name><Owner>pickbutton</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightclick event for pickbutton.</Description><Signature>on &lt;pickbutton&gt; rightclick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>pickbutton</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-CE0FD5F8-61D6-4B61-AB86-D2176CEE990B.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-CE0FD5F8-61D6-4B61-AB86-D2176CEE990B.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 8.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:colorpicker.changed</Id>
+      <Name>changed</Name><Owner>colorpicker</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the changed event for colorpicker.</Description><Signature>on &lt;colorpicker&gt; changed color do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>color</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>colorpicker</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-A10F3B7A-B147-48E5-8ADC-CCDC60F5DB1B.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-A10F3B7A-B147-48E5-8ADC-CCDC60F5DB1B.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:listbox.selected</Id>
+      <Name>selected</Name><Owner>listbox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the selected event for listbox.</Description><Signature>on &lt;listbox&gt; selected index do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>index</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>listbox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-7C37748B-C682-4834-B5A6-74185C8C661A.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-7C37748B-C682-4834-B5A6-74185C8C661A.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:listbox.doubleclicked</Id>
+      <Name>doubleClicked</Name><Owner>listbox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the doubleClicked event for listbox.</Description><Signature>on &lt;listbox&gt; doubleClicked index do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>index</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>listbox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-7C37748B-C682-4834-B5A6-74185C8C661A.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-7C37748B-C682-4834-B5A6-74185C8C661A.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:listbox.rightclick</Id>
+      <Name>rightClick</Name><Owner>listbox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightClick event for listbox.</Description><Signature>on &lt;listbox&gt; rightClick [index] do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>index</Name><Optional>true</Optional></ApiParameter></Parameters><ApplicableTypes><string>listbox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-7C37748B-C682-4834-B5A6-74185C8C661A.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-7C37748B-C682-4834-B5A6-74185C8C661A.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 2010.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:multilistbox.selected</Id>
+      <Name>selected</Name><Owner>multilistbox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the selected event for multilistbox.</Description><Signature>on &lt;multilistbox&gt; selected index do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>index</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>multilistbox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DBFFD89F-A6DD-46DC-BE74-5B8CEEA5402C.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DBFFD89F-A6DD-46DC-BE74-5B8CEEA5402C.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:multilistbox.selectionend</Id>
+      <Name>selectionEnd</Name><Owner>multilistbox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Selection change completed.</Description><Signature>on &lt;multilistbox&gt; selectionEnd do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>multilistbox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DBFFD89F-A6DD-46DC-BE74-5B8CEEA5402C.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DBFFD89F-A6DD-46DC-BE74-5B8CEEA5402C.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:multilistbox.doubleclicked</Id>
+      <Name>doubleClicked</Name><Owner>multilistbox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the doubleClicked event for multilistbox.</Description><Signature>on &lt;multilistbox&gt; doubleClicked index do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>index</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>multilistbox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DBFFD89F-A6DD-46DC-BE74-5B8CEEA5402C.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DBFFD89F-A6DD-46DC-BE74-5B8CEEA5402C.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:multilistbox.rightclick</Id>
+      <Name>rightClick</Name><Owner>multilistbox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightClick event for multilistbox.</Description><Signature>on &lt;multilistbox&gt; rightClick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>multilistbox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DBFFD89F-A6DD-46DC-BE74-5B8CEEA5402C.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DBFFD89F-A6DD-46DC-BE74-5B8CEEA5402C.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 2010.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:dropdownlist.selected</Id>
+      <Name>selected</Name><Owner>dropdownlist</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the selected event for dropdownlist.</Description><Signature>on &lt;dropdownlist&gt; selected index do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>index</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>dropdownlist</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-172DE6D6-796F-419B-936E-4FD64AD24CB9.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-172DE6D6-796F-419B-936E-4FD64AD24CB9.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:dropdownlist.rightclick</Id>
+      <Name>rightClick</Name><Owner>dropdownlist</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightClick event for dropdownlist.</Description><Signature>on &lt;dropdownlist&gt; rightClick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>dropdownlist</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-172DE6D6-796F-419B-936E-4FD64AD24CB9.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-172DE6D6-796F-419B-936E-4FD64AD24CB9.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 2010.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:combobox.selected</Id>
+      <Name>selected</Name><Owner>combobox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the selected event for combobox.</Description><Signature>on &lt;combobox&gt; selected index do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>index</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>combobox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-23B681B2-E85E-4B84-B216-5648819942CE.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-23B681B2-E85E-4B84-B216-5648819942CE.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:combobox.doubleclicked</Id>
+      <Name>doubleClicked</Name><Owner>combobox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the doubleClicked event for combobox.</Description><Signature>on &lt;combobox&gt; doubleClicked index do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>index</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>combobox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-23B681B2-E85E-4B84-B216-5648819942CE.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-23B681B2-E85E-4B84-B216-5648819942CE.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:combobox.entered</Id>
+      <Name>entered</Name><Owner>combobox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the entered event for combobox.</Description><Signature>on &lt;combobox&gt; entered text do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>text</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>combobox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-23B681B2-E85E-4B84-B216-5648819942CE.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-23B681B2-E85E-4B84-B216-5648819942CE.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:combobox.changed</Id>
+      <Name>changed</Name><Owner>combobox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the changed event for combobox.</Description><Signature>on &lt;combobox&gt; changed text do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>text</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>combobox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-23B681B2-E85E-4B84-B216-5648819942CE.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-23B681B2-E85E-4B84-B216-5648819942CE.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:combobox.rightclick</Id>
+      <Name>rightClick</Name><Owner>combobox</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightClick event for combobox.</Description><Signature>on &lt;combobox&gt; rightClick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>combobox</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-23B681B2-E85E-4B84-B216-5648819942CE.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-23B681B2-E85E-4B84-B216-5648819942CE.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 2010.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:mapbutton.picked</Id>
+      <Name>picked</Name><Owner>mapbutton</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the picked event for mapbutton.</Description><Signature>on &lt;mapbutton&gt; picked map do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>map</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>mapbutton</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-54F9E004-A178-48B1-A537-EB42546C1093.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-54F9E004-A178-48B1-A537-EB42546C1093.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:mapbutton.rightclick</Id>
+      <Name>rightclick</Name><Owner>mapbutton</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightclick event for mapbutton.</Description><Signature>on &lt;mapbutton&gt; rightclick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>mapbutton</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-54F9E004-A178-48B1-A537-EB42546C1093.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-54F9E004-A178-48B1-A537-EB42546C1093.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 8.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:materialbutton.picked</Id>
+      <Name>picked</Name><Owner>materialbutton</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the picked event for materialbutton.</Description><Signature>on &lt;materialbutton&gt; picked material do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>material</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>materialbutton</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DA0EEF5F-FF31-498D-A334-B4448F8E9A09.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DA0EEF5F-FF31-498D-A334-B4448F8E9A09.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:materialbutton.rightclick</Id>
+      <Name>rightclick</Name><Owner>materialbutton</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightclick event for materialbutton.</Description><Signature>on &lt;materialbutton&gt; rightclick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>materialbutton</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DA0EEF5F-FF31-498D-A334-B4448F8E9A09.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DA0EEF5F-FF31-498D-A334-B4448F8E9A09.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 8.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:radiobuttons.changed</Id>
+      <Name>changed</Name><Owner>radiobuttons</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the changed event for radiobuttons.</Description><Signature>on &lt;radiobuttons&gt; changed state do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>state</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>radiobuttons</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DEAB379E-2D06-438D-809E-D5C7E32D5A9F.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DEAB379E-2D06-438D-809E-D5C7E32D5A9F.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:radiobuttons.rightclick</Id>
+      <Name>rightClick</Name><Owner>radiobuttons</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightClick event for radiobuttons.</Description><Signature>on &lt;radiobuttons&gt; rightClick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>radiobuttons</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DEAB379E-2D06-438D-809E-D5C7E32D5A9F.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-DEAB379E-2D06-438D-809E-D5C7E32D5A9F.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 2010.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:progressbar.clicked</Id>
+      <Name>clicked</Name><Owner>progressbar</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the clicked event for progressbar.</Description><Signature>on &lt;progressbar&gt; clicked value do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>value</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>progressbar</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-0D4E6B29-A4D5-4838-A6E2-5683C57DF9B2.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-0D4E6B29-A4D5-4838-A6E2-5683C57DF9B2.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:progressbar.rightclick</Id>
+      <Name>rightClick</Name><Owner>progressbar</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the rightClick event for progressbar.</Description><Signature>on &lt;progressbar&gt; rightClick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>progressbar</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-0D4E6B29-A4D5-4838-A6E2-5683C57DF9B2.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-0D4E6B29-A4D5-4838-A6E2-5683C57DF9B2.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested. Available since 3ds Max 2010.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:timer.tick</Id>
+      <Name>tick</Name><Owner>timer</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Timer interval elapsed.</Description><Signature>on &lt;timer&gt; tick do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>timer</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-9A4F0A09-BB42-4EED-95CC-6B3D06939640.html</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2024/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-9A4F0A09-BB42-4EED-95CC-6B3D06939640.html</Source><FirstVersion>2024</FirstVersion><LastVersion>2024</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:rollout.open</Id>
+      <Name>open</Name><Owner>rollout</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the open event for rollout.</Description><Signature>on &lt;rollout&gt; open do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>rollout</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</Source><FirstVersion>2020</FirstVersion><LastVersion>2020</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:rollout.close</Id>
+      <Name>close</Name><Owner>rollout</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the close event for rollout.</Description><Signature>on &lt;rollout&gt; close do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>rollout</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</Source><FirstVersion>2020</FirstVersion><LastVersion>2020</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:rollout.oktoclose</Id>
+      <Name>oktoclose</Name><Owner>rollout</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Return true to allow closing, false to prevent it.</Description><Signature>on &lt;rollout&gt; oktoclose do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>rollout</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</Source><FirstVersion>2020</FirstVersion><LastVersion>2020</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:rollout.help</Id>
+      <Name>help</Name><Owner>rollout</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles the help event for rollout.</Description><Signature>on &lt;rollout&gt; help do &lt;expr&gt;</Signature>
+      <Parameters></Parameters><ApplicableTypes><string>rollout</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</Source><FirstVersion>2020</FirstVersion><LastVersion>2020</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:rollout.rolledup</Id>
+      <Name>rolledUp</Name><Owner>rollout</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Expansion changed: state is true when expanded.</Description><Signature>on &lt;rollout&gt; rolledUp state do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>state</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>rollout</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</Source><FirstVersion>2020</FirstVersion><LastVersion>2020</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:rollout.resized</Id>
+      <Name>resized</Name><Owner>rollout</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Floater size changed; handled by its first rollout only.</Description><Signature>on &lt;rollout&gt; resized size do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>size</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>rollout</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</Source><FirstVersion>2020</FirstVersion><LastVersion>2020</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:rollout.moved</Id>
+      <Name>moved</Name><Owner>rollout</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Floater position changed; handled by its first rollout only.</Description><Signature>on &lt;rollout&gt; moved position do &lt;expr&gt;</Signature>
+      <Parameters><ApiParameter><Name>position</Name><Optional>false</Optional></ApiParameter></Parameters><ApplicableTypes><string>rollout</string></ApplicableTypes>
+      <Documentation><string>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</string></Documentation>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2020/ENU/3DSMax-MAXScript/files/GUID-DC435555-362D-4A03-BCF2-21179C5442F2.htm</Source><FirstVersion>2020</FirstVersion><LastVersion>2020</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Documented event; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
+    </ApiSymbol>
+    <ApiSymbol>
+      <Id>autodesk:events:hyperlink.rightclick</Id><Name>rightClick</Name><Owner>hyperlink</Owner><Kind>Event</Kind><Origin>BuiltIn</Origin>
+      <Description>Handles a right-click on the hyperlink.</Description><Signature>on &lt;hyperlink&gt; rightClick do &lt;expr&gt;</Signature><Parameters />
+      <ApplicableTypes><string>hyperlink</string></ApplicableTypes>
+      <Evidence><ApiEvidence><Kind>Documentation</Kind><Source>https://help.autodesk.com/cloudhelp/2022/ENU/MAXScript-Help/files/MAXScript-Tools-and-Interaction/Creating-MAXScript-Tools/Scripted-Utilities-and-Rollouts/Rollout-User-Interface-Controls/Rollout-User-Interface-Controls-3/GUID-1586F216-378F-4772-931A-F224709189C5.html</Source><FirstVersion>2022</FirstVersion><LastVersion>2022</LastVersion><IsAvailable>true</IsAvailable><Confidence>SourceVerified</Confidence><Notes>Autodesk documentation; checked 2026-11-14. Runtime not tested.</Notes></ApiEvidence></Evidence>
     </ApiSymbol>
   </Symbols>
 </MaxScriptApiCatalog>

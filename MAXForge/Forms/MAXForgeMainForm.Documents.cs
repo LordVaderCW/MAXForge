@@ -9,6 +9,60 @@ namespace MAXForge
 {
     public partial class MainForm
     {
+        private void OpenScriptSource(string path)
+        {
+            System.ComponentModel.BackgroundWorker reader = new System.ComponentModel.BackgroundWorker();
+            reader.DoWork += delegate(object sender, System.ComponentModel.DoWorkEventArgs e)
+            { e.Result = ScriptPackage.Read((string)e.Argument); };
+            reader.RunWorkerCompleted += delegate(object sender, System.ComponentModel.RunWorkerCompletedEventArgs e)
+            {
+                reader.Dispose();
+                if (IsDisposed || Disposing || !IsHandleCreated) return;
+                // Do not rely on the caller's SynchronizationContext. It can have
+                // been replaced by another component or absent during startup.
+                try
+                {
+                    BeginInvoke(new MethodInvoker(delegate
+                    {
+                        if (IsDisposed || Disposing) return;
+                        Enabled = true; UseWaitCursor = false;
+                        if (e.Error != null) { ShowError("Unable to open source. " + e.Error.Message); return; }
+                        try { LoadScriptSource((LoadedScriptSource)e.Result); }
+                        catch (Exception error) { ShowError("Unable to open source. " + error.Message); }
+                    }));
+                }
+                catch (InvalidOperationException)
+                {
+                    // Closing the window can destroy its handle before posting.
+                    if (!IsDisposed && !Disposing && IsHandleCreated) throw;
+                }
+            };
+            Enabled = false; UseWaitCursor = true;
+            reader.RunWorkerAsync(path);
+        }
+
+        private void LoadScriptSource(LoadedScriptSource source)
+        {
+            MAXForgeProject project = new MAXForgeProject();
+            string name = Path.GetFileNameWithoutExtension(source.FullPath);
+            // The filename is retained verbatim; only the project identifier needs sanitizing.
+            string identifier = System.Text.RegularExpressions.Regex.Replace(name, "[^A-Za-z0-9_]", "_");
+            if (!MAXForgeControlDefinition.IsValidIdentifier(identifier)) identifier = "Script_" + identifier;
+            project.Name = identifier;
+            project.ProjectDirectory = Path.GetDirectoryName(source.FullPath);
+            project.GenerateCreateDialog = false;
+            project.GenerateHeader = false;
+            project.GenerateComments = false;
+            project.GenerateMacroScript = String.Equals(Path.GetExtension(source.FullPath), ".mcr", StringComparison.OrdinalIgnoreCase);
+            if (source.Sources != null) project.RestoreSources(source.Sources);
+            else project.Sources.Add(Path.GetFileName(source.FullPath), source.Text);
+            LoadProjectIntoWorkspace(project, null);
+            SelectEditorPage(tabPageScript);
+            WriteOutput("Opened source: " + source.FullPath + " [" + source.EncodingName + "]");
+            WriteOutput("Loaded " + project.Sources.Files.Count + " source files and " + project.Sources.Assets.Count + " supporting assets. Save retains them in the MAXForge project; Export Project Sources preserves their folder structure.");
+            if (project.Sources.IsMaxDirectoryLayout) WriteOutput("Package layout: legacy 3ds Max directories (scripts and UI). Path matches are static project navigation, not runtime validation.");
+        }
+
         private void AddFloaterNodes(TreeNode projectNode)
         {
             if (designerTree == null || designerTree.Source.Text != currentProject.SourceDocument) return;
@@ -121,22 +175,15 @@ namespace MAXForge
             FlushDesignerChanges();
             using (FolderBrowserDialog dialog = new FolderBrowserDialog())
             {
-                dialog.Description = "Choose an empty folder for the project's MAXScript source files.";
+                dialog.Description = "Choose an empty folder for the project sources and package assets, preserving their directory structure.";
                 if (dialog.ShowDialog(this) != DialogResult.OK) return;
                 try
                 {
                     if (Directory.GetFileSystemEntries(dialog.SelectedPath).Length != 0)
                         throw new InvalidOperationException("Choose an empty destination folder.");
                     EnsureSourceFiles();
-                    foreach (ProjectSourceFile file in currentProject.Sources.Files)
-                    {
-                        string destination = Path.Combine(dialog.SelectedPath, file.Path.Replace('/', Path.DirectorySeparatorChar));
-                        Directory.CreateDirectory(Path.GetDirectoryName(destination));
-                        // FileMode.CreateNew prevents a concurrent export from overwriting data.
-                        using (FileStream stream = new FileStream(destination, FileMode.CreateNew, FileAccess.Write, FileShare.None))
-                        using (StreamWriter writer = new StreamWriter(stream, new UTF8Encoding(false, true))) writer.Write(file.Text);
-                    }
-                    WriteOutput("Exported project sources: " + dialog.SelectedPath);
+                    ScriptPackage.Export(currentProject.Sources, dialog.SelectedPath);
+                    WriteOutput("Exported project sources and assets: " + dialog.SelectedPath);
                 }
                 catch (Exception error) { ShowError("Source export failed; any files already written remain in the destination. " + error.Message); }
             }

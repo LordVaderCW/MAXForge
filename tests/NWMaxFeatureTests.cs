@@ -37,6 +37,8 @@ internal static class NWMaxFeatureTests
     {
         try
         {
+            TestScriptOpening();
+            TestPackageLinks();
             string parser = "for i = 1 to 3 do format \"%\" i to:outputStream\nheight = selection.max.z - selection.min.z\nmax select all\n";
             SyntaxTree tree = Parse(parser); Valid(tree);
             Check(Nodes(tree.Root, SyntaxKind.ForExpression) == 1, "Loop boundary lost");
@@ -172,5 +174,97 @@ internal static class NWMaxFeatureTests
             Console.WriteLine("PASS: " + checks + " NWMax feature checks."); return 0;
         }
         catch (Exception error) { Console.Error.WriteLine(error); return 1; }
+    }
+
+    private static void TestPackageLinks()
+    {
+        ProjectSources sources = new ProjectSources { IsMaxDirectoryLayout = true };
+        sources.Add("scripts/Tool/main.ms", "");
+        sources.Add("scripts/Tool/lib/a.ms", "print 1");
+        string conditional = "global prefix = \"\"\nif autostart do prefix = \"Tool/\"\nfileIn (prefix + \"lib/a.ms\")";
+        Check(SourceFileLinks.Find(Parse(conditional), "scripts/Tool/main.ms", sources)[0].TargetPath == "scripts/Tool/lib/a.ms", "Conditional path alternatives did not converge");
+        Check(SourceFileLinks.Find(Parse("fileIn (scriptsPath + \"Tool/lib/a.ms\")"), "UI/MacroScripts/tool.mcr", sources)[0].TargetPath == "scripts/Tool/lib/a.ms", "scriptsPath mapping missing");
+        Check(SourceFileLinks.Find(Parse("prefix = getINISetting config \"Paths\" \"Root\"\nfileIn (prefix + \"lib/a.ms\")"), "scripts/Tool/main.ms", sources)[0].TargetPath == null, "Runtime call was guessed");
+        Check(SourceFileLinks.Find(Parse("global prefix = \"\"\nprefix = unknownFunction()\nfileIn (prefix + \"lib/a.ms\")"), "scripts/Tool/main.ms", sources)[0].TargetPath == null, "Unknown assignment did not invalidate path");
+        sources.Add("scripts/lib/a.ms", "print 2");
+        Check(SourceFileLinks.Find(Parse(conditional), "scripts/Tool/main.ms", sources)[0].Resolution.Contains("Ambiguous"), "Distinct project targets were silently selected");
+        Check(SourceFileLinks.Find(Parse("fileIn \"../../../../escape.ms\""), "scripts/Tool/main.ms", sources)[0].TargetPath == null, "Path escaped package root");
+        byte[] data = { 0, 1, 255 };
+        sources.AddAsset("UI/Icons/tool.bmp", data); data[0] = 90;
+        ProjectSources copy = sources.Clone(); copy.Assets[0].GetBytes()[1] = 91;
+        Check(sources.Assets[0].GetBytes()[0] == 0 && sources.Assets[0].GetBytes()[1] == 1, "Package asset is mutable through caller buffers");
+        bool rejected = false;
+        try { sources.AddAsset("../escape.bin", data); } catch (ArgumentException) { rejected = true; }
+        Check(rejected, "Asset traversal accepted");
+        rejected = false;
+        try { sources.AddAsset("scripts/Tool/main.ms", data); } catch (InvalidOperationException) { rejected = true; }
+        Check(rejected, "Asset/source collision accepted");
+        Check(SourceFileLinks.Find(Parse("global prefix = @\""), "scripts/Tool/main.ms", sources).Count == 0, "Incomplete path literal crashed navigation");
+    }
+
+    private static void TestScriptOpening()
+    {
+        string directory = Path.Combine(Path.GetTempPath(), "MAXForge-open-" + Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(directory);
+        try
+        {
+            string script = "-- exact Unicode λ\r\nrollout imported \"Imported\" (button b \"Keep\" pos:[10,20])\r\n";
+            string ms = Path.Combine(directory, "123 sample-file.ms");
+            File.WriteAllText(ms, script, new UTF8Encoding(true, true));
+            LoadedScriptSource loaded = ScriptSourceReader.Read(ms);
+            Check(loaded.Text == script && loaded.EncodingName == "UTF-8", "UTF-8 source/BOM/newlines changed");
+            string mcr = Path.Combine(directory, "example.MCR");
+            string macro = "macroScript example category:\"Tests\" (rollout macroUI \"Macro\" (button b \"Go\"))";
+            File.WriteAllText(mcr, macro, new UnicodeEncoding(true, true, true));
+            Check(ScriptSourceReader.Read(mcr).Text == macro, "UTF-16 macro source changed");
+            string legacy = Path.Combine(directory, "legacy.ms");
+            File.WriteAllBytes(legacy, Encoding.GetEncoding(1252).GetBytes("-- café\r\n"));
+            Check(ScriptSourceReader.Read(legacy).Text == "-- café\r\n" && ScriptSourceReader.Read(legacy).EncodingName.Contains("1252"), "Legacy fallback failed");
+            string invalid = Path.Combine(directory, "invalid.ms");
+            File.WriteAllBytes(invalid, new byte[] { 0xef, 0xbb, 0xbf, 0xff });
+            bool rejected = false;
+            try { ScriptSourceReader.Read(invalid); } catch (InvalidDataException) { rejected = true; }
+            Check(rejected, "Malformed BOM-marked Unicode silently replaced");
+            using (MainForm main = new MainForm())
+            {
+                main.ShowInTaskbar = false; main.Opacity = 0; main.Show();
+                Control.CheckForIllegalCrossThreadCalls = true;
+                SynchronizationContext previousContext = SynchronizationContext.Current;
+                try
+                {
+                    SynchronizationContext.SetSynchronizationContext(null);
+                    Call(main, "OpenScriptSource", ms);
+                }
+                finally { SynchronizationContext.SetSynchronizationContext(previousContext); }
+                DateTime deadline = DateTime.UtcNow.AddSeconds(10);
+                while (!main.Enabled)
+                { Application.DoEvents(); Thread.Sleep(10); if (DateTime.UtcNow > deadline) throw new TimeoutException("Source opening timed out"); }
+                MAXForgeCodeEditor editor = (MAXForgeCodeEditor)Field(main, "richTextBoxScript"); Wait(editor);
+                MAXForgeProject project = (MAXForgeProject)Field(main, "currentProject");
+                Check(editor.Text == script && !editor.ReadOnly, "Opened script is not exact/editable");
+                Check(project.PrimaryRollout.Name == "imported" && project.PrimaryRollout.Controls[0].X == 10, "Imported script did not reach designer");
+                Check(project.Sources.ActiveFile.Path == "123 sample-file.ms" && Field(main, "currentProjectPath") == null, "Import lost filename or overwrites original on project save");
+                editor.ApplySourceChange(script, script + "-- edit"); Wait(editor);
+                Check(File.ReadAllText(ms) == script, "Editor modified original file implicitly");
+                string saved = Path.Combine(directory, "saved.maxforge");
+                Call(null, "WriteProjectFile", project, saved);
+                Check(((MAXForgeProject)Call(null, "ReadProjectFile", saved)).SourceDocument == editor.Text, "Imported source did not survive project save");
+                Call(main, "LoadScriptSource", ScriptSourceReader.Read(mcr)); Wait(editor);
+                project = (MAXForgeProject)Field(main, "currentProject");
+                Check(editor.Text == macro && project.Rollouts.Count == 1 && project.Rollouts[0].SourceOwner.Contains("MacroScript"), "Macro rollout not projected in its owner");
+                File.WriteAllText(invalid, "rollout broken \"Incomplete\" (", new UTF8Encoding(false));
+                Call(main, "LoadScriptSource", ScriptSourceReader.Read(invalid)); Wait(editor);
+                Check(editor.Text == File.ReadAllText(invalid) && !editor.ReadOnly, "Invalid script discarded or locked");
+                Check(((MAXForgeProject)Field(main, "currentProject")).Rollouts.Count == 0, "Invalid script retained another file's design");
+                typeof(MainForm).GetField("projectModified", BindingFlags.Instance | BindingFlags.NonPublic).SetValue(main, false);
+                main.Close();
+            }
+        }
+        finally
+        {
+            // Only files created by this fixture are removed, without recursive deletion.
+            foreach (string file in Directory.GetFiles(directory)) File.Delete(file);
+            Directory.Delete(directory);
+        }
     }
 }

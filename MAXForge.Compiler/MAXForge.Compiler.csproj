@@ -44,6 +44,7 @@
     <Compile Include="MAXForgeMacroScriptGenerator.cs" />
     <Compile Include="MAXForgeRolloutGenerator.cs" />
     <Compile Include="MAXForgeScriptGenerator.cs" />
+    <Compile Include="MAXForgeEventEditor.cs" />
     <Compile Include="MAXForgeSourceSynchronizer.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>

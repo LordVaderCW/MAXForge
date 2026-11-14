@@ -87,14 +87,16 @@ namespace MAXForge.Controls
             if (sources.ActiveFile == null || LatestAnalysis == null || LatestAnalysis.Tree.Source.Text != sources.ActiveFile.Text)
             { relatedFiles.Visible = false; return; }
             ToolStripLabel label = new ToolStripLabel("Linked files:"); relatedFiles.Items.Add(label);
-            foreach (SourceFileLink link in SourceFileLinks.Find(LatestAnalysis.Tree, sources.ActiveFile.Path))
+            HashSet<string> shown = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            foreach (SourceFileLink link in SourceFileLinks.Find(LatestAnalysis.Tree, sources.ActiveFile.Path, sources))
             {
+                if (!shown.Add(link.TargetPath ?? link.Expression)) continue;
                 ProjectSourceFile target = sources.Find(link.TargetPath);
                 string caption = target != null ? Path.GetFileName(target.Path) : link.TargetPath ?? "Computed path";
                 ToolStripButton button = new ToolStripButton(caption.Replace("&", "&&"));
                 button.Enabled = target != null;
                 button.Tag = target == null ? null : target.Path;
-                button.ToolTipText = target != null ? target.Path : link.Expression + " — " + (link.TargetPath == null ? "unresolved" : "not in project");
+                button.ToolTipText = link.Expression + " — " + (target != null ? target.Path + "\n" : "") + link.Resolution;
                 button.Click += RequestDocument;
                 relatedFiles.Items.Add(button);
             }

@@ -523,6 +523,9 @@ internal static class CodeEditorTests
             Check(main.OwnedForms.Length == 0, "Returning to Default closes empty floating windows");
             Check(workspaceEditor.Text == workspaceSource && ((Scintilla)Field(workspaceEditor, "engine")).Handle == workspaceEditorHandle,
                 "Workspace restores preserve source and the existing native editor");
+            // This fixture owns an unsaved generated project. Source preservation
+            // was checked above; do not block automated cleanup on a Save dialog.
+            typeof(MainForm).GetField("projectModified", BindingFlags.Instance | BindingFlags.NonPublic).SetValue(main, false);
             main.Close();
         }
         using (MainForm restarted = new MainForm())
@@ -534,6 +537,7 @@ internal static class CodeEditorTests
                 ((SplitContainer)Field(restarted, "splitContainerTools")).Orientation == Orientation.Horizontal,
                 "Shown restores the chosen startup preset from deserialized settings");
             Check(((ToolStripDropDownButton)Field(restarted, "workspaceDropDown")).Text.Contains(saved.StartupWorkspace), "Startup preset appears in toolbar selector");
+            typeof(MainForm).GetField("projectModified", BindingFlags.Instance | BindingFlags.NonPublic).SetValue(restarted, false);
             restarted.Close();
         }
     }

@@ -219,6 +219,16 @@
     <Compile Include="Designer\MAXForgeRolloutCanvas.Designer.cs">
       <DependentUpon>MAXForgeRolloutCanvas.cs</DependentUpon>
     </Compile>
+    <Compile Include="Designer\MAXForgeRolloutCanvas.SourceMenu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Designer\MAXForgeRolloutCanvas.FloaterLayout.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Designer\MAXForgeRolloutCanvas.Floaters.cs">
+      <DependentUpon>MAXForgeRolloutCanvas.cs</DependentUpon>
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="Forms\MAXForgeMainForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -249,6 +259,29 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\MAXForgeMainForm.Source.cs">
+      <DependentUpon>MAXForgeMainForm.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeMainForm.Images.cs">
+      <DependentUpon>MAXForgeMainForm.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Designer\MAXForgeRolloutCanvas.Images.cs">
+      <DependentUpon>MAXForgeRolloutCanvas.cs</DependentUpon>
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Designer\MAXForgeDesignerControl.Images.cs">
+      <DependentUpon>MAXForgeDesignerControl.cs</DependentUpon>
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeMainForm.Events.cs">
+      <DependentUpon>MAXForgeMainForm.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeMainForm.DesignDocuments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeMainForm.Floaters.cs">
       <DependentUpon>MAXForgeMainForm.cs</DependentUpon>
       <SubType>Form</SubType>
     </Compile>

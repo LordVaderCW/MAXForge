@@ -55,6 +55,7 @@
     <Compile Include="Language\SourceText.cs" />
     <Compile Include="Language\RolloutSourceProjection.cs" />
     <Compile Include="Language\FloaterSourceProjection.cs" />
+    <Compile Include="Language\ProjectFloaterProjection.cs" />
     <Compile Include="Language\SyntaxToken.cs" />
     <Compile Include="Language\MaxScriptLexer.cs" />
     <Compile Include="Language\SyntaxNode.cs" />
@@ -73,6 +74,8 @@
     <Compile Include="MAXForgeControlDefinition.cs" />
     <Compile Include="MAXForgeProject.cs" />
     <Compile Include="ProjectSources.cs" />
+    <Compile Include="ScriptSourceReader.cs" />
+    <Compile Include="ScriptPackage.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="MAXForgeRollout.cs" />
   </ItemGroup>

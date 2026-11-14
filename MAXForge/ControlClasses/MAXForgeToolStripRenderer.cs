@@ -368,7 +368,9 @@ namespace MAXForge.Controls
         protected override void OnRenderOverflowButtonBackground(
             ToolStripItemRenderEventArgs e)
         {
-            DrawToolbarItemBackground(e);
+            // The framework also draws the overflow chevrons here. Omitting them
+            // hides the way to reach linked files that do not fit in the strip.
+            base.OnRenderOverflowButtonBackground(e);
         }
 
         #endregion

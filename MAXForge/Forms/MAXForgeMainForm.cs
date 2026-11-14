@@ -574,7 +574,7 @@ namespace MAXForge
                 {
                     writer.WriteStartDocument();
                     writer.WriteStartElement("MaxForgeProject");
-                    writer.WriteAttributeString("formatVersion", project.Sources.Files.Count > 0 ? "3" : project.SourceDocument == null ? "1" : "2");
+                    writer.WriteAttributeString("formatVersion", (project.Sources.IsMaxDirectoryLayout || project.Sources.Assets.Count > 0) ? "4" : project.Sources.Files.Count > 0 ? "3" : project.SourceDocument == null ? "1" : "2");
                     if (project.Sources.Files.Count > 0) project.Sources.Write(writer);
                     else if (project.SourceDocument != null)
                     {
@@ -749,9 +749,9 @@ namespace MAXForge
             using (OpenFileDialog dialog =
                 new OpenFileDialog())
             {
-                dialog.Title = "Open MAXForge Project";
+                dialog.Title = "Open Project or MAXScript";
                 dialog.Filter =
-                    "MAXForge Project (*.maxforge)|*.maxforge";
+                    "Projects and scripts (*.maxforge;*.ms;*.mcr)|*.maxforge;*.ms;*.mcr|MAXForge Project (*.maxforge)|*.maxforge|MAXScript (*.ms)|*.ms|MacroScript (*.mcr)|*.mcr";
 
                 dialog.CheckFileExists = true;
 
@@ -763,6 +763,11 @@ namespace MAXForge
 
                 try
                 {
+                    if (!String.Equals(Path.GetExtension(dialog.FileName), ProjectExtension, StringComparison.OrdinalIgnoreCase))
+                    {
+                        OpenScriptSource(dialog.FileName);
+                        return;
+                    }
                     MAXForgeProject project =
                         ReadProjectFile(dialog.FileName);
 
@@ -793,7 +798,7 @@ namespace MAXForge
 
             if (root == null ||
                 root.Name != "MaxForgeProject" ||
-                (root.GetAttribute("formatVersion") != "1" && root.GetAttribute("formatVersion") != "2" && root.GetAttribute("formatVersion") != "3"))
+                (root.GetAttribute("formatVersion") != "1" && root.GetAttribute("formatVersion") != "2" && root.GetAttribute("formatVersion") != "3" && root.GetAttribute("formatVersion") != "4"))
             {
                 throw new InvalidDataException(
                     "Unsupported MAXForge project format.");
@@ -803,10 +808,10 @@ namespace MAXForge
 
             project.Name = ReadElement(root, "Name", "Project");
             XmlElement sourceElement = root.SelectSingleNode("SourceDocument") as XmlElement;
-            if (root.GetAttribute("formatVersion") == "3")
+            if (root.GetAttribute("formatVersion") == "3" || root.GetAttribute("formatVersion") == "4")
             {
                 if (sourceElement != null) throw new InvalidDataException("Multiple source storage formats were supplied.");
-                project.RestoreSources(ProjectSources.Read(root.SelectSingleNode("Sources") as XmlElement));
+                project.RestoreSources(ProjectSources.Read(root.SelectSingleNode("Sources") as XmlElement, root.GetAttribute("formatVersion") == "4"));
             }
             else if (root.GetAttribute("formatVersion") == "2")
             {
@@ -815,7 +820,7 @@ namespace MAXForge
                 project.SourceDocument = new UTF8Encoding(false, true).GetString(Convert.FromBase64String(sourceElement.InnerText));
             }
             else if (sourceElement != null) throw new InvalidDataException("Source documents require project format version 2.");
-            if (root.GetAttribute("formatVersion") != "3" && root.SelectSingleNode("Sources") != null)
+            if (root.GetAttribute("formatVersion") != "3" && root.GetAttribute("formatVersion") != "4" && root.SelectSingleNode("Sources") != null)
                 throw new InvalidDataException("Multiple source files require format version 3.");
             project.Description =
                 ReadElement(root, "Description", "");
@@ -1145,6 +1150,7 @@ namespace MAXForge
             currentRollout = rollout;
             rolloutCanvas.Rollout = rollout;
             propertyGrid1.SelectedObject = rollout;
+            RefreshEditableAssets();
 
             RefreshApplicationState();
         }

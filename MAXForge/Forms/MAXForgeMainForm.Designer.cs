@@ -68,6 +68,8 @@ namespace MAXForge
             this.tabControlEditor = new MAXForge.Controls.MAXForgeTabControl();
             this.tabPageDesigner = new System.Windows.Forms.TabPage();
             this.panelDesigner = new MAXForge.Controls.MAXForgePanel();
+            this.tabControlDesignDocuments = new MAXForge.Controls.MAXForgeTabControl();
+            this.tabPageDesignOverview = new System.Windows.Forms.TabPage();
             this.tabPageScript = new System.Windows.Forms.TabPage();
             this.richTextBoxScript = new MAXForge.Controls.MAXForgeCodeEditor();
             this.tabControlOutput = new MAXForge.Controls.MAXForgeTabControl();
@@ -76,6 +78,9 @@ namespace MAXForge
             this.splitContainerRight = new MAXForge.Controls.MAXForgeSplitContainer();
             this.propertyGrid1 = new MAXForge.Controls.MAXForgePropertyGrid();
             this.labelProperties = new System.Windows.Forms.Label();
+            this.propertyGridEvents = new MAXForge.Controls.MAXForgePropertyGrid();
+            this.labelEvents = new System.Windows.Forms.Label();
+            this.buttonEditEvent = new MAXForge.Controls.MAXForgeButton();
             this.dockTargets = new System.Windows.Forms.Panel();
             this.dockLeftLabel = new System.Windows.Forms.Label();
             this.dockTabsLabel = new System.Windows.Forms.Label();
@@ -123,6 +128,7 @@ namespace MAXForge
             this.tabPageOutput.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainerRight)).BeginInit();
             this.splitContainerRight.Panel1.SuspendLayout();
+            this.splitContainerRight.Panel2.SuspendLayout();
             this.splitContainerRight.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -172,7 +178,7 @@ namespace MAXForge
             this.openProjectToolStripMenuItem.Name = "openProjectToolStripMenuItem";
             this.openProjectToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.O)));
             this.openProjectToolStripMenuItem.Size = new System.Drawing.Size(195, 22);
-            this.openProjectToolStripMenuItem.Text = "&Open Project...";
+            this.openProjectToolStripMenuItem.Text = "&Open...";
             // 
             // saveProjectToolStripMenuItem
             // 
@@ -321,7 +327,7 @@ namespace MAXForge
             this.toolStripButtonOpen.Name = "toolStripButtonOpen";
             this.toolStripButtonOpen.Size = new System.Drawing.Size(40, 23);
             this.toolStripButtonOpen.Text = "Open";
-            this.toolStripButtonOpen.ToolTipText = "Open an existing MAXForge project";
+            this.toolStripButtonOpen.ToolTipText = "Open a MAXForge project or .ms/.mcr script";
             // 
             // toolStripButtonSave
             // 
@@ -658,6 +664,8 @@ namespace MAXForge
             this.editorLayoutToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(228, 230, 232);
             this.editorLayoutContextItem.ForeColor = System.Drawing.Color.FromArgb(228, 230, 232);
             this.editorLayoutContextMenu.Name = "editorLayoutContextMenu";
+            this.editorLayoutContextMenu.Opening += new System.ComponentModel.CancelEventHandler(this.LayoutContextOpening);
+            this.toolsLayoutContextMenu.Opening += new System.ComponentModel.CancelEventHandler(this.LayoutContextOpening);
             this.editorLayoutContextMenu.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.editorLayoutContextItem});
             this.editorLayoutContextItem.Name = "editorLayoutContextItem";
@@ -681,7 +689,22 @@ namespace MAXForge
             // tabPageDesigner
             // 
             this.tabPageDesigner.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(51)))), ((int)(((byte)(56)))));
-            this.tabPageDesigner.Controls.Add(this.panelDesigner);
+            this.tabPageDesigner.Controls.Add(this.tabControlDesignDocuments);
+            // MAXForgePalette.WorkspaceBackground and TextPrimary, serialized for VS2010.
+            this.tabControlDesignDocuments.BackColor = System.Drawing.Color.FromArgb(48, 51, 56);
+            this.tabControlDesignDocuments.ForeColor = System.Drawing.Color.FromArgb(228, 230, 232);
+            this.tabControlDesignDocuments.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tabControlDesignDocuments.Name = "tabControlDesignDocuments";
+            this.tabControlDesignDocuments.DrawMode = System.Windows.Forms.TabDrawMode.OwnerDrawFixed;
+            this.tabControlDesignDocuments.ItemSize = new System.Drawing.Size(0, 24);
+            this.tabControlDesignDocuments.SynchronizePageColours = false;
+            this.tabControlDesignDocuments.ShowToolTips = true;
+            this.tabControlDesignDocuments.Controls.Add(this.tabPageDesignOverview);
+            this.tabControlDesignDocuments.SelectedIndexChanged += new System.EventHandler(this.DesignDocumentChanged);
+            this.tabPageDesignOverview.BackColor = System.Drawing.Color.FromArgb(48, 51, 56);
+            this.tabPageDesignOverview.Name = "tabPageDesignOverview";
+            this.tabPageDesignOverview.Text = "Project UI";
+            this.tabPageDesignOverview.Controls.Add(this.panelDesigner);
             this.tabPageDesigner.Location = new System.Drawing.Point(4, 32);
             this.tabPageDesigner.Name = "tabPageDesigner";
             this.tabPageDesigner.Size = new System.Drawing.Size(752, 504);
@@ -781,11 +804,13 @@ namespace MAXForge
             this.splitContainerRight.Panel1.Controls.Add(this.propertyGrid1);
             this.splitContainerRight.Panel1.Controls.Add(this.labelProperties);
             this.splitContainerRight.Panel1MinSize = 50;
-            this.splitContainerRight.Panel2Collapsed = true;
+            this.splitContainerRight.Panel2.Controls.Add(this.propertyGridEvents);
+            this.splitContainerRight.Panel2.Controls.Add(this.buttonEditEvent);
+            this.splitContainerRight.Panel2.Controls.Add(this.labelEvents);
             this.splitContainerRight.Panel2MinSize = 50;
             this.splitContainerRight.Size = new System.Drawing.Size(290, 720);
             this.splitContainerRight.SplitterColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(38)))), ((int)(((byte)(42)))));
-            this.splitContainerRight.SplitterDistance = 200;
+            this.splitContainerRight.SplitterDistance = 380;
             this.splitContainerRight.SplitterHoverColor = System.Drawing.Color.FromArgb(((int)(((byte)(86)))), ((int)(((byte)(92)))), ((int)(((byte)(99)))));
             this.splitContainerRight.SplitterWidth = 5;
             this.splitContainerRight.TabIndex = 0;
@@ -822,6 +847,49 @@ namespace MAXForge
             this.labelProperties.TabIndex = 1;
             this.labelProperties.Text = "  Properties";
             this.labelProperties.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.propertyGridEvents.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(49)))), ((int)(((byte)(53)))));
+            this.propertyGridEvents.CategoryForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(228)))), ((int)(((byte)(230)))), ((int)(((byte)(232)))));
+            this.propertyGridEvents.CommandsBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(49)))), ((int)(((byte)(53)))));
+            this.propertyGridEvents.CommandsForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(228)))), ((int)(((byte)(230)))), ((int)(((byte)(232)))));
+            this.propertyGridEvents.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.propertyGridEvents.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.propertyGridEvents.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(228)))), ((int)(((byte)(230)))), ((int)(((byte)(232)))));
+            this.propertyGridEvents.HelpBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(43)))), ((int)(((byte)(46)))), ((int)(((byte)(50)))));
+            this.propertyGridEvents.HelpForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(176)))), ((int)(((byte)(183)))), ((int)(((byte)(191)))));
+            this.propertyGridEvents.LineColor = System.Drawing.Color.FromArgb(((int)(((byte)(75)))), ((int)(((byte)(80)))), ((int)(((byte)(86)))));
+            this.propertyGridEvents.Location = new System.Drawing.Point(0, 26);
+            this.propertyGridEvents.Name = "propertyGridEvents";
+            this.propertyGridEvents.PropertySort = System.Windows.Forms.PropertySort.Alphabetical;
+            this.propertyGridEvents.Size = new System.Drawing.Size(290, 694);
+            this.propertyGridEvents.TabIndex = 0;
+            this.propertyGridEvents.ToolbarVisible = false;
+            this.propertyGridEvents.ViewBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(49)))), ((int)(((byte)(53)))));
+            this.propertyGridEvents.ViewForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(228)))), ((int)(((byte)(230)))), ((int)(((byte)(232)))));
+            // 
+            // labelEvents
+            // 
+            this.labelEvents.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(58)))), ((int)(((byte)(62)))), ((int)(((byte)(67)))));
+            this.labelEvents.Dock = System.Windows.Forms.DockStyle.Top;
+            this.labelEvents.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(228)))), ((int)(((byte)(230)))), ((int)(((byte)(232)))));
+            this.labelEvents.Location = new System.Drawing.Point(0, 0);
+            this.labelEvents.Name = "labelEvents";
+            this.labelEvents.Size = new System.Drawing.Size(290, 26);
+            this.labelEvents.TabIndex = 1;
+            this.labelEvents.Text = "  Events";
+            this.labelEvents.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.propertyGridEvents.SelectedGridItemChanged += new System.Windows.Forms.SelectedGridItemChangedEventHandler(this.EventRowChanged);
+            this.buttonEditEvent.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.buttonEditEvent.Name = "buttonEditEvent";
+            this.buttonEditEvent.Size = new System.Drawing.Size(290, 30);
+            this.buttonEditEvent.Text = "Create Handler";
+            this.buttonEditEvent.Enabled = false;
+            this.buttonEditEvent.TabIndex = 2;
+            // MAXForgePalette.ButtonBackground / TextPrimary, also visible at design time.
+            this.buttonEditEvent.BackColor = System.Drawing.Color.FromArgb(104, 110, 118);
+            this.buttonEditEvent.ForeColor = System.Drawing.Color.FromArgb(228, 230, 232);
+            this.buttonEditEvent.Click += new System.EventHandler(this.EditSelectedEvent);
+            this.propertyGrid1.SelectedObjectsChanged += new System.EventHandler(this.EventTargetChanged);
+            this.Shown += new System.EventHandler(this.LoadEventCatalog);
             // 
             // MainForm
             // 
@@ -874,6 +942,7 @@ namespace MAXForge
             this.tabControlOutput.ResumeLayout(false);
             this.tabPageOutput.ResumeLayout(false);
             this.splitContainerRight.Panel1.ResumeLayout(false);
+            this.splitContainerRight.Panel2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.splitContainerRight)).EndInit();
             this.splitContainerRight.ResumeLayout(false);
             this.ResumeLayout(false);
@@ -954,6 +1023,8 @@ namespace MAXForge
         private System.Windows.Forms.TabPage tabPageDesigner;
         private System.Windows.Forms.TabPage tabPageScript;
         private MAXForge.Controls.MAXForgePanel panelDesigner;
+        private MAXForge.Controls.MAXForgeTabControl tabControlDesignDocuments;
+        private System.Windows.Forms.TabPage tabPageDesignOverview;
         private MAXForge.Controls.MAXForgeCodeEditor richTextBoxScript;
 
         private MAXForge.Controls.MAXForgeTabControl tabControlOutput;
@@ -962,5 +1033,8 @@ namespace MAXForge
 
         private MAXForge.Controls.MAXForgePropertyGrid propertyGrid1;
         private System.Windows.Forms.Label labelProperties;
+        private MAXForge.Controls.MAXForgePropertyGrid propertyGridEvents;
+        private System.Windows.Forms.Label labelEvents;
+        private MAXForge.Controls.MAXForgeButton buttonEditEvent;
     }
 }

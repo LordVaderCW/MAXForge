@@ -121,6 +121,36 @@ foreach ($config in $Configuration) {
         $featureProcess.WaitForExit()
         Get-Content -LiteralPath (Join-Path $stage 'feature-tests.log')
         if ($featureProcess.ExitCode -ne 0) { Get-Content -LiteralPath (Join-Path $stage 'feature-errors.log'); throw 'NWMax feature tests failed.' }
+        $eventExe = Join-Path $output 'EventHandlerTests.exe'
+        $eventArguments = @('/nologo', '/noconfig', '/nostdlib+', '/target:exe', "/platform:$architecture", "/out:$eventExe")
+        foreach ($name in @('mscorlib.dll', 'System.dll', 'System.Core.dll', 'System.Drawing.dll', 'System.Windows.Forms.dll')) {
+            $eventArguments += '/reference:' + (Join-Path $references $name)
+        }
+        foreach ($name in @('MAXForge.exe', 'MAXForge.Core.dll', 'MAXForge.Compiler.dll')) {
+            $eventArguments += '/reference:' + (Join-Path $output $name)
+        }
+        $eventArguments += Join-Path $repository 'tests\EventHandlerTests.cs'
+        & $compiler $eventArguments
+        if ($LASTEXITCODE -ne 0) { throw 'Event handler test compilation failed.' }
+        $eventProcess = Start-Process -FilePath $eventExe -PassThru -WindowStyle Hidden -RedirectStandardOutput (Join-Path $stage 'event-tests.log') -RedirectStandardError (Join-Path $stage 'event-errors.log')
+        $eventProcessHandle = $eventProcess.Handle
+        if (-not $eventProcess.WaitForExit(60000)) { $eventProcess.Kill(); throw 'Event handler tests timed out.' }
+        $eventProcess.WaitForExit()
+        Get-Content -LiteralPath (Join-Path $stage 'event-tests.log')
+        if ($eventProcess.ExitCode -ne 0) { Get-Content -LiteralPath (Join-Path $stage 'event-errors.log'); throw 'Event handler tests failed.' }
+        $assetExe = Join-Path $output 'AssetPreviewTests.exe'
+        $assetArguments = @('/nologo', '/noconfig', '/nostdlib+', '/target:exe', "/platform:$architecture", "/out:$assetExe")
+        foreach ($name in @('mscorlib.dll', 'System.dll', 'System.Core.dll', 'System.Drawing.dll', 'System.Windows.Forms.dll')) {
+            $assetArguments += '/reference:' + (Join-Path $references $name)
+        }
+        foreach ($name in @('MAXForge.exe', 'MAXForge.Core.dll', 'MAXForge.Compiler.dll')) {
+            $assetArguments += '/reference:' + (Join-Path $output $name)
+        }
+        $assetArguments += Join-Path $repository 'tests\AssetPreviewTests.cs'
+        & $compiler $assetArguments
+        if ($LASTEXITCODE -ne 0) { throw 'Asset preview test compilation failed.' }
+        & $assetExe
+        if ($LASTEXITCODE -ne 0) { throw 'Asset preview tests failed.' }
         Write-Host "PASS: $config / $target"
     }
 }

@@ -18,6 +18,13 @@ namespace MAXForge
 
         private void InitializeProjectSource()
         {
+            editableAssetRevision++;
+            ResetDesignDocuments();
+            floaterProjectionRevision++;
+            editingFloaterPanel = false;
+            requestedFloaterSource = null;
+            rolloutCanvas.SetSourceContext(null, null);
+            rolloutCanvas.ShowFloaters(null, null);
             if (designerSyncTimer != null) designerSyncTimer.Stop();
             designerChangesPending = false;
             if (!HasSourceDocument)
@@ -73,8 +80,11 @@ namespace MAXForge
                 finally { displayingSource = false; }
                 currentProject.SourceDocument = source;
                 designerTree = MaxScriptParser.Parse(new SourceText(source, null));
+                rolloutCanvas.SetSourceContext(designerTree, currentProject.Sources.ActiveFile == null ? null : currentProject.Sources.ActiveFile.Path);
                 designerBaseline = MAXForgeSourceSynchronizer.Snapshot(currentProject);
                 projectedSource = source;
+                RefreshEvents();
+                RefreshEditableAssets();
             }
             catch (InvalidOperationException exception)
             {
@@ -113,6 +123,7 @@ namespace MAXForge
         private void ProjectSourceChanged(object sender, EventArgs e)
         {
             if (displayingSource || updatingInterface || !HasSourceDocument) return;
+            floaterProjectionRevision++;
             if (designerChangesPending)
             {
                 designerChangesPending = false;
@@ -123,6 +134,7 @@ namespace MAXForge
             projectModified = true;
             RefreshApplicationState();
             statusLabel.Text = "Source edited; updating designer...";
+            RefreshEvents();
         }
 
         private void ProjectSourceAnalyzed(object sender, EventArgs e)
@@ -158,10 +170,15 @@ namespace MAXForge
                 model.AddRollout(rollout);
             }
             designerTree = tree;
+            rolloutCanvas.SetSourceContext(tree, currentProject.Sources.ActiveFile == null ? null : currentProject.Sources.ActiveFile.Path);
             ReplaceDesignerModels(model);
             if (selectedHost != null) RestoreSourcePropertySelection(selectedHost);
             designerBaseline = MAXForgeSourceSynchronizer.Snapshot(currentProject);
             statusLabel.Text = "Source and designer synchronized.";
+            SelectRequestedFloaterSource();
+            RefreshProjectFloaters(tree);
+            RefreshEditableAssets();
+            RefreshEvents();
             int count = 0;
             foreach (string message in projection.Messages)
             { if (count++ == 20) break; WriteOutput(message); }

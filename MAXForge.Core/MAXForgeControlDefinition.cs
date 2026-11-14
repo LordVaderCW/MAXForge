@@ -1,4 +1,4 @@
-﻿
+
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -123,6 +123,47 @@ namespace MAXForge.Core
         }
 
         public const string DefaultRadioLabels = "#(\"Option 1\", \"Option 2\")";
+
+        [Category("Appearance"), DisplayName("Preview text"), ReadOnly(true)]
+        [Description("Statically resolved text assigned by the rollout open handler. Preview only; the authored Text and handler remain unchanged.")]
+        public string PreviewText { get; set; }
+
+        [Category("Images"), DisplayName("Images expression")]
+        [Description("MAXScript images: array, including image, mask, image count and state indices. Expressions are preserved; edit variables in source.")]
+        public string Images
+        {
+            get { return GetProperty("images") ?? String.Empty; }
+            set
+            {
+                string type = ControlType.ToLowerInvariant();
+                if (type != "button" && type != "checkbutton" && type != "mapbutton" && type != "materialbutton")
+                    throw new ArgumentException("The images parameter is supported by button, checkbutton, mapbutton and materialbutton controls.");
+                SetProperty("images", value);
+            }
+        }
+
+        [Category("Images"), DisplayName("File name expression")]
+        [Description("MAXScript fileName: expression for a bitmap control. Use a quoted filename or an existing source variable.")]
+        public string ImageFileName
+        {
+            get { return GetProperty("fileName") ?? String.Empty; }
+            set
+            {
+                if (!String.Equals(ControlType, "bitmap", StringComparison.OrdinalIgnoreCase))
+                    throw new ArgumentException("The fileName image parameter belongs to bitmap controls.");
+                SetProperty("fileName", value);
+            }
+        }
+
+        [Category("Images"), DisplayName("Resolved image"), ReadOnly(true)]
+        [Description("Packaged image path used by the static preview. Not written into MAXScript.")]
+        public string PreviewImagePath { get; set; }
+
+        [Category("Images"), DisplayName("Resolved mask"), ReadOnly(true)]
+        public string PreviewMaskPath { get; set; }
+
+        [Category("Images"), DisplayName("Preview status"), ReadOnly(true)]
+        public string ImagePreviewStatus { get; set; }
 
         [Category("Control Parameters")]
         [Description("RadioButtons labels as a MAXScript string array, for example #(\"Small\", \"Large\"). Computed expressions are preserved.")]

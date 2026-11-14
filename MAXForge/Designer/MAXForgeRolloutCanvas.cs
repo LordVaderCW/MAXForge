@@ -67,6 +67,7 @@ namespace MAXForge.Designer
         public MAXForgeRolloutCanvas()
         {
             InitializeComponent();
+            ConfigureSourceMenu();
 
             SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint |
                 ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
@@ -103,6 +104,7 @@ namespace MAXForge.Designer
             }
             set
             {
+                if (floaterProjection != null) ClearFloaterPreview();
                 if (Object.ReferenceEquals(rollout, value))
                 {
                     return;
@@ -113,6 +115,7 @@ namespace MAXForge.Designer
                     EndRolloutResize(false);
                 }
 
+                editableAssetSources = null; editableAssets = null;
                 rollout = value;
 
                 RebuildVisualControls();
@@ -537,6 +540,7 @@ namespace MAXForge.Designer
                 MAXForgePalette.TextPrimary;
 
             panelRollout.Paint += PanelRollout_Paint;
+            panelWorkspace.Paint += FloaterWorkspacePaint;
 
             panelRollout.MouseDown +=
                 PanelRollout_MouseDown;
@@ -579,6 +583,12 @@ namespace MAXForge.Designer
 
         private void UpdateDesignerStatus()
         {
+            panelWorkspace.Invalidate();
+            if (floaterProjection != null)
+            {
+                labelGridStatus.Text = "Static preview | Grid: " + (showGrid ? "On" : "Off");
+                return;
+            }
             if (rollout == null)
             {
                 labelRolloutName.Text = "No Rollout";
@@ -620,6 +630,7 @@ namespace MAXForge.Designer
                 new MAXForgeDesignerControl();
 
             visual.Definition = definition;
+            ApplyEditableAssets(visual);
 
             visual.Selected += Visual_Selected;
 
@@ -670,6 +681,7 @@ namespace MAXForge.Designer
 
         private void UpdateRolloutLayout()
         {
+            if (floaterProjection != null) { BuildFloaterWindows(); return; }
             if (updatingLayout)
             {
                 return;
@@ -685,6 +697,13 @@ namespace MAXForge.Designer
                 int modelHeight =
                     rollout == null ? 200 : rollout.Height;
 
+                // Keep the authored rollout dimensions, but expose every control for editing.
+                if (rollout != null)
+                    foreach (MAXForgeControlDefinition item in rollout.Controls)
+                    {
+                        modelWidth = Math.Max(modelWidth, item.X + item.Width + 8);
+                        modelHeight = Math.Max(modelHeight, item.Y + MAXForgeDesignerControl.PreviewHeight(item) + 8);
+                    }
                 int displayWidth = Scale(modelWidth);
 
                 int displayHeight =
@@ -760,6 +779,7 @@ namespace MAXForge.Designer
 
         private void CenterRollout()
         {
+            if (floaterProjection != null) { ArrangeFloaterWindows(); return; }
             int width = panelWorkspace.ClientSize.Width;
             int height = panelWorkspace.ClientSize.Height;
 
@@ -1301,6 +1321,7 @@ namespace MAXForge.Designer
 
             // Always draw the resize grip, even when
             // the designer grid is disabled.
+            PaintSourceGroups(e.Graphics);
             DrawRolloutResizeGrip(e.Graphics);
         }
 

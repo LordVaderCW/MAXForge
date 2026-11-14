@@ -97,7 +97,7 @@ namespace MaxForge.Language
             if (Dimension(node, "width", out value)) rollout.Width = Math.Max(1, value);
             if (Dimension(node, "height", out value)) rollout.Height = Math.Max(1, value);
             foreach (SyntaxNode child in node.Children)
-                if (child.Kind == SyntaxKind.Block) AddControls(child, rollout);
+                if (child.Kind == SyntaxKind.Block) AddControls(child, rollout, 8, Math.Max(16, rollout.Width - 16), 8);
             rollouts.Add(rollout);
         }
 
@@ -118,15 +118,17 @@ namespace MaxForge.Language
             }
         }
 
-        private void AddControls(SyntaxNode body, MAXForgeRollout rollout)
+        private int AddControls(SyntaxNode body, MAXForgeRollout rollout, int left, int width, int top)
         {
+            int bottom = top, column = 0, columns = 1;
             foreach (SyntaxNode node in body.Children)
             {
                 if (node.Kind == SyntaxKind.GroupDefinition)
                 {
                     messages.Add("Group auto-layout is approximated in the designer: " + rollout.Name);
                     foreach (SyntaxNode child in node.Children)
-                        if (child.Kind == SyntaxKind.Block) AddControls(child, rollout);
+                        if (child.Kind == SyntaxKind.Block) bottom = AddControls(child, rollout, left + 6, Math.Max(16, width - 12), bottom + 16) + 9;
+                    column = 0;
                     continue;
                 }
                 if (node.Kind != SyntaxKind.ControlDefinition) continue;
@@ -136,17 +138,32 @@ namespace MaxForge.Language
                 control.TabOrder = rollout.Controls.Count;
                 // Captions are optional; the identifier is not a runtime caption.
                 control.Text = Caption(node, String.Empty);
-                control.X = 10; control.Y = 10 + control.TabOrder * 30;
-                SyntaxNode position = Argument(node, "pos");
-                int x, y;
-                if (position != null && position.Kind == SyntaxKind.PointExpression && position.Children.Count == 2 &&
-                    Integer(position.Children[0], out x) && Integer(position.Children[1], out y))
-                { control.X = x; control.Y = y; }
-                else messages.Add(control.Name + ": automatic or computed position uses a preview position; source is unchanged.");
                 int value;
-                if (Dimension(node, "width", out value)) control.Width = value;
-                if (Dimension(node, "height", out value)) control.Height = value;
-                else if (control.ControlType == "listbox" || control.ControlType == "combobox" || control.ControlType == "dropdownlist" || control.ControlType == "multilistbox") control.Height = 10;
+                if (column == 0)
+                {
+                    columns = Dimension(node, "across", out value) ? Math.Max(1, Math.Min(32, value)) : 1;
+                    top = bottom;
+                }
+                int cellWidth = Math.Max(1, width / columns);
+                control.Width = Dimension(node, "width", out value) ? value :
+                    Argument(node, "width") != null ? control.Width :
+                    control.ControlType.Contains("button") ? Math.Min(cellWidth, control.Text.Length * 6 + 12) : cellWidth;
+                control.Height = Dimension(node, "height", out value) ? value :
+                    control.ControlType == "checkbox" ? 16 : control.ControlType == "label" || control.ControlType == "hyperlink" ? 15 : 21;
+                bool rows = control.ControlType == "listbox" || control.ControlType == "combobox" || control.ControlType == "dropdownlist" || control.ControlType == "multilistbox";
+                if (rows && Argument(node, "height") == null) control.Height = 10;
+                SyntaxNode alignment = Argument(node, "align");
+                string align = alignment == null ? (control.ControlType == "checkbox" || control.ControlType == "edittext" ? "#left" : "#center") : alignment.Text;
+                int x = left + column * cellWidth + (align == "#left" ? 0 : align == "#right" ? cellWidth - control.Width : (cellWidth - control.Width) / 2);
+                int y = top, px, py;
+                if (Argument(node, "pos") != null && !Point(Argument(node, "pos"), out px, out py))
+                    messages.Add(control.Name + ": computed position uses a preview position; source is unchanged.");
+                if (Point(Argument(node, "pos"), out px, out py)) { x = px; y = py; }
+                else if (Point(Argument(node, "offset"), out px, out py)) { x += px; y += py; }
+                control.X = Math.Max(0, x); control.Y = Math.Max(0, y);
+                int pixelHeight = rows ? (control.ControlType == "listbox" || control.ControlType == "multilistbox" ? control.Height * 16 + 4 : 21) : control.Height;
+                bottom = Math.Max(bottom, control.Y + pixelHeight + 4);
+                if (++column >= columns) column = 0;
                 foreach (SyntaxNode child in node.Children)
                     if (child.Kind == SyntaxKind.NamedArgument && child.Children.Count == 1)
                         control.Properties[child.Name] = child.Children[0].Text;
@@ -159,6 +176,14 @@ namespace MaxForge.Language
                 if (visible != null && Boolean.TryParse(visible.Text, out flag)) control.Visible = flag;
                 rollout.AddControl(control);
             }
+            return bottom;
+        }
+        private static bool Point(SyntaxNode node, out int x, out int y)
+        {
+            x = y = 0;
+            return node != null && node.Kind == SyntaxKind.PointExpression && node.Children.Count == 2 &&
+                Int32.TryParse(node.Children[0].Text, out x) && Int32.TryParse(node.Children[1].Text, out y) &&
+                Math.Abs((long)x) <= 10000 && Math.Abs((long)y) <= 10000;
         }
 
         private bool Dimension(SyntaxNode node, string name, out int value)

@@ -11,7 +11,7 @@ internal static class ApiBrowserTests
     internal static void SeedCatalogue()
     {
         ApiRegistry registry = BuiltInApiCatalog.Load();
-        Check(registry.Count == 17, "Bundled catalogue did not load all seventeen entries.");
+        Check(registry.Count == 65, "Bundled catalogue did not load all 65 entries.");
         Check(Object.ReferenceEquals(registry, BuiltInApiCatalog.Load()), "Registry is not cached.");
         Check(registry.FindByName("classOf")[0].Parameters.Count == 1, "Function parameter missing.");
         Check(registry.FindByName("pressed")[0].Owner == "button", "Event owner missing.");
@@ -19,11 +19,11 @@ internal static class ApiBrowserTests
         Check(registry.FindByName("newRolloutFloater")[0].Origin == ApiSymbolOrigin.BuiltIn, "Floater origin missing.");
         foreach (ApiSearchResult result in registry.Search("", null, 2026))
         {
-            Check(result.Availability == ApiAvailability.Available, "2026 documentation evidence missing.");
+            Check(result.Availability == (result.Symbol.Id.StartsWith("autodesk:events:") ? ApiAvailability.Unknown : ApiAvailability.Available), "Version-specific documentation evidence incorrect.");
             foreach (ApiEvidence evidence in result.Symbol.Evidence)
             {
                 Check(evidence.Kind == ApiEvidenceKind.Documentation, "Seed incorrectly claims runtime validation.");
-                Check(evidence.FirstVersion == 2026 && evidence.LastVersion == 2026, "Seed extrapolates versions.");
+                Check(evidence.FirstVersion == evidence.LastVersion && (evidence.FirstVersion == 2026 || evidence.FirstVersion == 2024 || evidence.FirstVersion == 2020 || evidence.FirstVersion == 2022), "Seed extrapolates versions.");
                 Check(new Uri(evidence.Source).Host == "help.autodesk.com", "Seed has no Autodesk provenance.");
             }
         }
@@ -65,7 +65,7 @@ internal static class ApiBrowserTests
                     TextBox details = Find<TextBox>(browser, "details");
                     Button help = Find<Button>(browser, "documentation");
                     WaitForSearch(browser);
-                    Check(results.Rows.Count == 17, "Initial catalogue results missing.");
+                    Check(results.Rows.Count == 65, "Initial catalogue results missing.");
                     search.Text = "CLASS";
                     WaitForSearch(browser);
                     Check(results.Rows.Count == 1 && details.Text.Contains("classOf <value>"), "Prefix selection/details failed.");
@@ -82,7 +82,7 @@ internal static class ApiBrowserTests
                     search.Text = "";
                     category.SelectedItem = ApiSymbolKind.Event;
                     WaitForSearch(browser);
-                    Check(results.Rows.Count == 2, "Event category filtering failed.");
+                    Check(results.Rows.Count == 50, "Event category filtering failed.");
                     search.Text = "noSuchEntry";
                     WaitForSearch(browser);
                     Check(results.Rows.Count == 0 && !help.Enabled, "Empty results retained a help target.");

@@ -1,0 +1,171 @@
+CHECK 0: Unicode comment style
+CHECK 1: Rollout declaration style
+CHECK 2: Event style
+CHECK 3: Bracket style
+CHECK 4: String delimiter ignored
+CHECK 5: Multiline delimiter pair
+CHECK 6: Comment delimiter ignored
+CHECK 7: Lexical source preservation
+CHECK 8: Escaped quote remains inside string
+CHECK 9: Incomplete multiline string style
+CHECK 10: Incomplete source preserved
+CHECK 11: Literal createDialog dimensions projected without execution
+CHECK 12: Duplicate control declarations do not replace valid canvas
+CHECK 13: Computed layout is preserved and reported, never executed
+CHECK 14: Source function completion
+CHECK 15: No authoritative unverified API completion
+CHECK 16: No completion in end-of-file comment
+CHECK 17: Signature uses documented catalogue metadata
+CHECK 18: Native engine handle
+CHECK 19: Native Unicode source preserved
+CHECK 20: Native style applied
+CHECK 21: Graphite background
+CHECK 22: Native margins
+CHECK 23: Read-only commands preserve generated source
+CHECK 24: Fold preserves source
+CHECK 25: Native fold hides body
+CHECK 26: Native fold expands body
+CHECK 27: Explicit refresh invalidates cached analysis
+CHECK 28: Inserted comment restyles changed lexical context
+CHECK 29: Deletion restores shifted native styles
+CHECK 30: Comment selected lines
+CHECK 31: Grouped comment undo
+CHECK 32: Redo
+CHECK 33: Replace all advances past inserted text
+CHECK 34: Replacement applied
+CHECK 35: Replace undo
+CHECK 36: Case-insensitive find
+CHECK 37: Find selects match
+CHECK 38: Go to UTF16 line/column
+CHECK 39: Indent selection
+CHECK 40: Unindent selection
+CHECK 41: Diagnostic offset
+CHECK 42: Clear obsolete diagnostics
+CHECK 43: Settings applied
+CHECK 44: Source file round trip
+CHECK 45: Generated refresh cannot replace editable buffer
+CHECK 46: Large document line and character counts
+CHECK 47: Large document final-line styling
+3000-line analysis and native styling: 477 ms (includes debounce).
+CHECK 48: Options action is inside its panel: buttonOK
+CHECK 49: Options action is inside its panel: buttonCancel
+CHECK 50: Options action is inside its panel: buttonApply
+CHECK 51: Folding setting displayed
+CHECK 52: Output console remains RichTextBox
+CHECK 53: MainForm generated preview
+CHECK 54: Default workspace uses tabs
+CHECK 55: Both views visible side by side
+CHECK 56: Layout preserves editor handle, source and selection
+CHECK 57: Context command restores tabs and active script
+CHECK 58: Both views visible side by side
+CHECK 59: Layout preserves editor handle, source and selection
+CHECK 60: Context command restores tabs and active script
+CHECK 61: Both views visible side by side
+CHECK 62: Layout preserves editor handle, source and selection
+CHECK 63: Context command restores tabs and active script
+CHECK 64: Divider position restored within session
+CHECK 65: Drag script to left edge creates reversed split
+CHECK 66: Drag to opposite edge swaps panes
+CHECK 67: Drop on other tab strip combines tabs
+CHECK 68: Dragging shows a docking preview before changing layout
+CHECK 69: Docking guide remains hidden during drag
+CHECK 70: Docking preview uses solid themed border window
+CHECK 71: Preview border has hollow centre
+CHECK 72: Mouse movement retains border without hide/show flicker
+CHECK 73: Escape consumes active docking gesture
+CHECK 74: Escape clears preview and preserves layout
+CHECK 75: Drop outside workspace keeps a live floating designer
+CHECK 76: Floating designer hosts the original live canvas
+CHECK 77: Closing floating editor redocks without disposing its content
+CHECK 78: Designer tab can dock on the right
+CHECK 79: Menu restores tabs from reversed split
+CHECK 80: Drag gestures preserve native editor and source selection
+CHECK 81: MAXScript remains editable in floating window
+CHECK 82: Floating source edits persist to project
+CHECK 83: Floating editor preserves undo history
+CHECK 84: Floating tab redocks with original editor handle
+CHECK 85: Zoom remains inside header at width 120
+CHECK 86: Header labels cannot overlap zoom at width 120
+CHECK 87: Zoom remains inside header at width 180
+CHECK 88: Header labels cannot overlap zoom at width 180
+CHECK 89: Zoom remains inside header at width 250
+CHECK 90: Header labels cannot overlap zoom at width 250
+CHECK 91: Zoom remains inside header at width 340
+CHECK 92: Header labels cannot overlap zoom at width 340
+CHECK 93: Zoom remains inside header at width 700
+CHECK 94: Header labels cannot overlap zoom at width 700
+CHECK 95: Zoom selector still updates the canvas
+CHECK 96: Existing generator output unchanged
+CHECK 97: Tab switching preserves source
+CHECK 98: Designer refresh reaches new editor
+CHECK 99: Declarations round trip
+CHECK 100: User event source round trip
+CHECK 101: Existing project reopen
+CHECK 102: Designer remains editable
+CHECK 103: Source editing enabled by default
+CHECK 104: Editor outline is reused for Toolbox at sidebar size: visible=True, border={X=2387,Y=236,Width=101,Height=666}, region={X=0,Y=0,Width=210,Height=670}, dragging=True, capture=True, preview={X=2387,Y=236,Width=101,Height=666}
+CHECK 105: Reused outline stays above floating panes without activation
+CHECK 106: Mouse event from another host retains correct screen position
+CHECK 107: Mixed-host mouse movement retains Toolbox docking target
+CHECK 108: Mixed-host release docks Toolbox and clears drag preview
+CHECK 109: Toolbox and Project dock side by side in either order
+CHECK 110: Tool selections survive docking
+CHECK 111: Sidebar docking leaves editor layout unchanged
+CHECK 112: Sidebar context command returns both tools to tabs
+CHECK 113: Toolbox floating drag cancels safely
+CHECK 114: Toolbox floats with original live list
+CHECK 115: Floating toolbox still inserts designer controls
+CHECK 116: Floating toolbox redocks
+CHECK 117: Project Explorer floats with original tree
+CHECK 118: Closing Project returns sidebar tabs
+CHECK 119: Closing floating Project does not redock floating script
+CHECK 120: Top target stacks MAXScript above Design
+CHECK 121: Bottom target swaps stacked views and preserves divider
+CHECK 122: Stacked docking preserves native editor
+CHECK 123: Stacked editor panes return to tabs
+CHECK 124: Stack height restored after tabbed layout
+CHECK 125: Side-by-side command switches from stacked orientation
+CHECK 126: Toolbox docks below Project
+CHECK 127: Toolbox docks above Project
+CHECK 128: Bottom edge supports stacked sidebar docking
+CHECK 129: Sidebar stack returns to tabs without changing editor orientation
+CHECK 130: Code declarations projected into project
+CHECK 131: Literal control layout projected
+CHECK 132: Rollout dimensions projected
+CHECK 133: Canvas displays code projection
+CHECK 134: Build and refresh preserve authored source exactly
+CHECK 135: Designer patches layout while preserving handler
+CHECK 136: Undo designer edit restores source and canvas
+CHECK 137: Redo designer edit restores source and canvas
+CHECK 138: Designer rename updates declaration and event target
+CHECK 139: Toolbox insertion adds source declaration
+CHECK 140: Toolbox insertion preserves authored code
+CHECK 141: Designer rollout creation adds source
+CHECK 142: Delete control preserves its handler as commented source
+CHECK 143: Incomplete edit retains last valid canvas and source
+CHECK 144: Incomplete source rejects visual transaction without changing source
+CHECK 145: Version 2 preserves incomplete Unicode source and CRLF
+CHECK 146: Project clone preserves source document
+CHECK 147: Reopened source stays editable
+CHECK 148: Code rename reconciles controls
+CHECK 149: Deleted declarations remove preview rollouts
+CHECK 150: Settings clone isolates nested workspace snapshots
+CHECK 151: Options settings copy preserves independent presets
+CHECK 152: Workspace name, startup and pane order survive XML round trip
+CHECK 153: Default restores tabbed groups: tools=True, editors=True, owned=0, default=0
+CHECK 154: Preset restores reversed top/bottom Toolbox/Project
+CHECK 155: Preset restores reversed side-by-side editor group
+CHECK 156: Preset restores proportional dividers
+CHECK 157: Default restores tabbed groups: tools=True, editors=True, owned=0, default=0
+CHECK 158: Preset restores reversed top/bottom Toolbox/Project
+CHECK 159: Preset restores reversed side-by-side editor group
+CHECK 160: Preset restores proportional dividers
+CHECK 161: Default restores tabbed groups: tools=True, editors=True, owned=0, default=0
+CHECK 162: Preset restores reversed top/bottom Toolbox/Project
+CHECK 163: Preset restores reversed side-by-side editor group
+CHECK 164: Preset restores proportional dividers
+CHECK 165: Preset restores all four live floating views
+CHECK 166: Preset restores floating window bounds
+CHECK 167: Offscreen floating preset is clamped to an available monitor
+CHECK 168: Returning to Default closes empty floating windows
+CHECK 169: Workspace restores preserve source and the existing native editor

@@ -266,7 +266,7 @@ namespace MAXForge.Designer
         /// Creates a MAXForge-themed preview for the
         /// corresponding MAXScript control type.
         /// </summary>
-        private Control CreatePreviewControl(
+        internal Control CreatePreviewControl(
             MAXForgeControlDefinition controlDefinition)
         {
             if (controlDefinition == null)
@@ -466,8 +466,13 @@ namespace MAXForge.Designer
                 return;
             }
 
-            previewControl =
-                CreatePreviewControl(definition);
+            MAXForgeControlDefinition previewDefinition = definition;
+            if (definition.PreviewText != null)
+            {
+                previewDefinition = definition.Clone();
+                previewDefinition.Text = definition.PreviewText;
+            }
+            previewControl = CreateImagePreview() ?? CreatePreviewControl(previewDefinition);
 
             previewControl.Name = "previewControl";
             previewControl.Dock = DockStyle.Fill;

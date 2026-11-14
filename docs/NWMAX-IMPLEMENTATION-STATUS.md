@@ -8,7 +8,7 @@ Date: 2026-11-14. This extends the existing application; it does not replace its
 |---|---|
 | Parser corrections | Keyword-shaped named arguments such as `to:` and member names such as `.max` parse in their proper context. Regression checks retain `for ... to ...`, real MAX commands and commented declarations. |
 | Multi-file projects | Version 3 `.maxforge` projects retain a relative source tree, entry file, active file and exact Unicode text/newlines. Each editor document retains its own undo/redo buffer, selection and scroll position. Existing version 1/2 projects remain readable. |
-| Dreamweaver-style linked navigation | A top row selects project source files. A second row shows literal `fileIn`/`include` references from the active script. Existing project targets are clickable; missing, external and computed targets are marked unresolved. This is navigation, not a claim about 3ds Max's runtime search order. |
+| Dreamweaver-style linked navigation | A top row selects project source files. A second row shows `fileIn`/`include` references from the active script. Literal concatenation, authored string alternatives and the package scripts root can resolve to unique project targets; missing, ambiguous and unknown runtime targets remain unresolved. This is navigation, not a claim about 3ds Max's runtime search order. |
 | Nested interfaces | Static plugin, custom-attribute, macro and utility owners qualify rollout identities. Identically named rollouts in different owners remain separate. Layout/caption/property changes patch the original nested declaration without moving it or rebuilding plugin parameters and handlers. |
 | Floaters | Project Explorer exposes authored `newRolloutFloater` and `addRollout` calls, including conditional call sites. The Properties panel edits title/width/height expressions and panel `rolledUp`/`border` expressions. Edits are undoable, reject stale snapshots and preserve surrounding docking/startup code. Panel entries retain source order, which is not necessarily runtime display order. |
 | Controls | Toolbox exposure for CheckButton, Hyperlink, Bitmap, MultiListBox, ProgressBar and Timer. CheckButton reflects its literal checked state; links have a non-launching preview; progress reflects literal values. Caption generation covers checkbuttons/hyperlinks/bitmaps. Timer generation omits layout and visual timer moves are rejected. |
@@ -25,7 +25,7 @@ Open [LinkedFilesDemo.maxforge](../samples/LinkedFilesDemo.maxforge) for a two-f
 4. Save Project to retain all source buffers. Use **Build → Export Project Sources** to write the source tree into an empty destination folder.
 5. Select nested rollout nodes to edit their controls. Select **Floater:** or **Panel:** entries to inspect/change source-backed hosting properties.
 
-The first source is the recorded entry point. Build/Copy/Export Script operate on the active document. No source is automatically executed, imported from disk or combined into one script.
+The first source is the recorded entry point. Build/Copy/Export Script operate on the active document. No source is automatically executed or combined into one script. Opening a loose script imports static linked sources; a detected scripts/UI distribution imports its package trees. See [package paths](PACKAGE-PATHS.md).
 
 ## Validation
 
@@ -44,13 +44,13 @@ No NWMax scripts or bundled executables were run. Static zero-error parsing does
 
 ## Remaining work and deliberate limits
 
-- **Deferred import milestone:** a user-facing `.ms`/`.mcr` importer, recursive dependency intake, encoding detection/preservation, resource intake and conflict handling. This remains later-stage work as requested.
+- **Script opening now implemented:** File → Open / Ctrl+O accepts `.ms` and `.mcr`, loads their exact decoded text into the editor and projects their own rollouts. UTF-8, BOM-marked Unicode and a reported Windows-1252 fallback are supported. Save creates a `.maxforge` project; Export Script writes edited script text as UTF-8. Package source/resource intake is now supported; original-encoding export and external conflict handling remain later work.
 - Project-wide symbol resolution, cross-file rename/reference search, configurable load paths and conditional/dynamic dependency evaluation are not implemented. `include` currently remains a source-level call in the parser; compile-time textual splicing, including fragments, needs dedicated analysis support.
 - Nested plugin parameter/control binding refactoring is not implemented. Visual rename/removal of nested rollouts/controls is restricted; edit their source and associated bindings together. This preserves parameters and handlers rather than guessing references.
-- Floater support is source navigation and property editing. A combined multi-panel visual canvas, drag-reordering, runtime layout/category simulation and CUI docking configuration UI remain outstanding. Runtime-created rollouts inside functions/conditions are preserved but do not become static designer models.
+- Floater support now includes an assembled linked-panel preview with collapse/expand, packaged bitmap display and navigation to the owning editable rollout; see [floater preview](FLOATER-PREVIEW.md). Direct multi-panel dragging/reordering, runtime layout/category simulation and CUI docking configuration UI remain outstanding. Runtime-created rollouts inside functions/conditions are preserved but do not become static designer models.
 - Bitmap controls currently show their source image reference as a placeholder; image asset loading/rendering and image-button atlases remain outstanding. Computed values and automatic/group layout remain approximations. Full native events/properties for every control are not claimed.
 - Seventeen API records are a targeted expansion, not full 3ds Max API coverage. Mesh, skin, animation, material, viewport and CUI catalogue packs, richer receiver inference and target-version compatibility checks remain needed.
-- No per-file close/remove/rename UI, external-file watching, resource deployment, encoding-selection UI or project-wide diagnostic aggregation yet. Export uses UTF-8 without BOM and preserves text/newline characters; it does not claim original imported byte identity.
+- No per-file close/remove/rename UI, external-file watching, automatic installation, encoding-selection UI or project-wide diagnostic aggregation yet. Export uses UTF-8 without BOM and preserves text/newline characters; it does not claim original imported byte identity.
 
 ## Files
 

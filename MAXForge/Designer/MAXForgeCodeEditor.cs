@@ -195,7 +195,9 @@ namespace MAXForge.Controls
         {
             if (start < 0 || length < 0 || start > Text.Length - length) throw new ArgumentOutOfRangeException("start");
             if (engine == null) return;
-            engine.SetSelection(start + length, start); engine.ScrollCaret();
+            engine.Lines[engine.LineFromPosition(start)].EnsureVisible();
+            engine.SetSelection(start, start + length);
+            engine.ScrollCaret();
         }
         public void GoToSource(int line, int column)
         {
