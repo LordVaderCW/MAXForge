@@ -1,0 +1,4 @@
+﻿File	Lines	Errors	Warnings	RolloutsParsed	PluginsParsed	PreviewApplicable	RolloutsPreviewed	Milliseconds	PreviewMessages
+control.ms	1	0	0	0	0	True	0	21	
+member.ms	1	3	1	0	0	False	0	3	Source has syntax errors; retaining the last valid designer preview.
+stream.ms	1	2	2	0	0	False	0	0	Source has syntax errors; retaining the last valid designer preview.

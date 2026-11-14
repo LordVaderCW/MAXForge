@@ -1,0 +1,363 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{63F357A1-435B-436F-AA74-55C71151EE7F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MAXForge</RootNamespace>
+    <AssemblyName>MAXForge</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ScintillaNET, Version=3.6.3.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\jacobslusser.ScintillaNET.3.6.3\lib\net40\ScintillaNET.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Designer\MAXForgeCodeEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Designer\MAXForgeCodeEditor.Designer.cs">
+      <DependentUpon>MAXForgeCodeEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Designer\MAXForgeCodeEditor.Presentation.cs">
+      <DependentUpon>MAXForgeCodeEditor.cs</DependentUpon>
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Designer\MAXForgeCodeEditor.Documents.cs">
+      <DependentUpon>MAXForgeCodeEditor.cs</DependentUpon>
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Designer\MAXForgeCodeEditor.Commands.cs">
+      <DependentUpon>MAXForgeCodeEditor.cs</DependentUpon>
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Editor\IMAXForgeSourceEditor.cs" />
+    <Compile Include="Editor\MAXScriptSyntaxHighlighter.cs" />
+    <Compile Include="Editor\MAXScriptCompletionProvider.cs" />
+    <Compile Include="Forms\MAXForgeEditorCommandForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeEditorCommandForm.Designer.cs">
+      <DependentUpon>MAXForgeEditorCommandForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\MAXForgeEditorCommandForm.resx">
+      <DependentUpon>MAXForgeEditorCommandForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Content Include="..\packages\jacobslusser.ScintillaNET.3.6.3\LICENSE.ScintillaNET.txt">
+      <Link>LICENSE.ScintillaNET.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\packages\jacobslusser.ScintillaNET.3.6.3\LICENSE.Scintilla.txt">
+      <Link>LICENSE.Scintilla.txt</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Compile Include="Controls\MAXForgeButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeButton.Designer.cs">
+      <DependentUpon>MAXForgeButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeCheckBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeCheckBox.Designer.cs">
+      <DependentUpon>MAXForgeCheckBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeComboBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeComboBox.Designer.cs">
+      <DependentUpon>MAXForgeComboBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeGroupBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeGroupBox.Designer.cs">
+      <DependentUpon>MAXForgeGroupBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeListBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeListBox.Designer.cs">
+      <DependentUpon>MAXForgeListBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeMenuStrip.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeMenuStrip.Designer.cs">
+      <DependentUpon>MAXForgeMenuStrip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeNumericUpDown.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeNumericUpDown.Designer.cs">
+      <DependentUpon>MAXForgeNumericUpDown.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControlClasses\MAXForgePalette.cs" />
+    <Compile Include="Controls\MAXForgePanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgePanel.Designer.cs">
+      <DependentUpon>MAXForgePanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgePropertyGrid.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgePropertyGrid.Designer.cs">
+      <DependentUpon>MAXForgePropertyGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeRadioButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeRadioButton.Designer.cs">
+      <DependentUpon>MAXForgeRadioButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeSplitContainer.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeSplitContainer.Designer.cs">
+      <DependentUpon>MAXForgeSplitContainer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeStatusStrip.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeStatusStrip.Designer.cs">
+      <DependentUpon>MAXForgeStatusStrip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeTabControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeTabControl.Designer.cs">
+      <DependentUpon>MAXForgeTabControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MAXForgeTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeTextBox.Designer.cs">
+      <DependentUpon>MAXForgeTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControlClasses\MAXForgeThemeManager.cs" />
+    <Compile Include="Controls\MAXForgeToolStrip.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeToolStrip.Designer.cs">
+      <DependentUpon>MAXForgeToolStrip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControlClasses\MAXForgeToolStripRenderer.cs" />
+    <Compile Include="Controls\MAXForgeTreeView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MAXForgeTreeView.Designer.cs">
+      <DependentUpon>MAXForgeTreeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControlClasses\MAXForgeControlToolbox.cs" />
+    <Compile Include="Designer\MAXForgeDesignerControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Designer\MAXForgeDesignerControl.Designer.cs">
+      <DependentUpon>MAXForgeDesignerControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Designer\MAXForgeRolloutCanvas.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Designer\MAXForgeRolloutCanvas.Designer.cs">
+      <DependentUpon>MAXForgeRolloutCanvas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MAXForgeMainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeDockPreviewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeDockPreviewForm.Designer.cs">
+      <DependentUpon>MAXForgeDockPreviewForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\MAXForgeDockPreviewForm.resx">
+      <DependentUpon>MAXForgeDockPreviewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\MAXForgeFloatingEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeFloatingEditorForm.Designer.cs">
+      <DependentUpon>MAXForgeFloatingEditorForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\MAXForgeFloatingEditorForm.resx">
+      <DependentUpon>MAXForgeFloatingEditorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\MAXForgeMainForm.Layout.cs">
+      <DependentUpon>MAXForgeMainForm.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeMainForm.Documents.cs">
+      <DependentUpon>MAXForgeMainForm.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeMainForm.Source.cs">
+      <DependentUpon>MAXForgeMainForm.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Editor\ScriptAnalysisController.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Services\ApiCatalogueSession.cs" />
+    <Compile Include="Forms\MAXForgeApiBrowserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeDiscoveryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeDiscoveryForm.Designer.cs">
+      <DependentUpon>MAXForgeDiscoveryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MAXForgeApiBrowserForm.Designer.cs">
+      <DependentUpon>MAXForgeApiBrowserForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MAXForgeMainForm.Designer.cs">
+      <DependentUpon>MAXForgeMainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MAXForgeOptionsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeOptionsForm.Designer.cs">
+      <DependentUpon>MAXForgeOptionsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MAXForgeTestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeTestForm.Designer.cs">
+      <DependentUpon>MAXForgeTestForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\MAXForgeSettings.cs" />
+    <Compile Include="Settings\MAXForgeWorkspace.cs" />
+    <Compile Include="Designer\MAXForgeDesignerControl.Previews.cs">
+      <DependentUpon>MAXForgeDesignerControl.cs</DependentUpon>
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeMainForm.Workspaces.cs">
+      <DependentUpon>MAXForgeMainForm.cs</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Forms\MAXForgeProjectForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MAXForgeProjectForm.Designer.cs">
+      <DependentUpon>MAXForgeProjectForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Settings\MAXForgeTheme.cs" />
+    <EmbeddedResource Include="Designer\MAXForgeRolloutCanvas.resx">
+      <DependentUpon>MAXForgeRolloutCanvas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MAXForgeMainForm.resx">
+      <DependentUpon>MAXForgeMainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MAXForgeApiBrowserForm.resx">
+      <DependentUpon>MAXForgeApiBrowserForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MAXForgeDiscoveryForm.resx">
+      <DependentUpon>MAXForgeDiscoveryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MAXForgeOptionsForm.resx">
+      <DependentUpon>MAXForgeOptionsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MAXForgeProjectForm.resx">
+      <DependentUpon>MAXForgeProjectForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MAXForgeTestForm.resx">
+      <DependentUpon>MAXForgeTestForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MAXForge.Core\MAXForge.Core.csproj">
+      <Project>{A09D69BE-7A24-45A7-A7DF-A2210BE0BE51}</Project>
+      <Name>MAXForge.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MAXForge.Compiler\MAXForge.Compiler.csproj">
+      <Project>{A2DC6A58-6805-44AD-BD78-1CBBC9EFDE4F}</Project>
+      <Name>MAXForge.Compiler</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

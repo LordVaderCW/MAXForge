@@ -1,0 +1,9 @@
+﻿File	Line	Column	Severity	Code	Message
+member.ms	1	20	Error	MXP002	Expected an identifier.
+member.ms	1	23	Error	MXP002	Expected a MAX command.
+member.ms	1	23	Error	MXP002	Expected an expression.
+member.ms	1	23	Warning	MXP003	Unsupported or misplaced token retained in source.
+stream.ms	1	18	Error	MXP002	Expected an expression.
+stream.ms	1	18	Warning	MXP003	Unsupported or misplaced token retained in source.
+stream.ms	1	20	Error	MXP002	Expected an expression.
+stream.ms	1	20	Warning	MXP003	Unsupported or misplaced token retained in source.

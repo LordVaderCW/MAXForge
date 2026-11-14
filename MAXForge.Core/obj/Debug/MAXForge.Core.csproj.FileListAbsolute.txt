@@ -1,0 +1,5 @@
+H:\MAXForge\MAXForge.Core\bin\Debug\MAXForge.Core.dll
+H:\MAXForge\MAXForge.Core\bin\Debug\MAXForge.Core.pdb
+H:\MAXForge\MAXForge.Core\obj\Debug\MAXForge.Core.dll
+H:\MAXForge\MAXForge.Core\obj\Debug\MAXForge.Core.pdb
+H:\MAXForge\MAXForge.Core\obj\Debug\MAXForge.Core.csprojResolveAssemblyReference.cache

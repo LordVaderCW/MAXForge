@@ -1,0 +1,7 @@
+P:\OAI\Agent\MAXForge\MAXForge\bin\Release\MAXForge.exe
+P:\OAI\Agent\MAXForge\MAXForge\bin\Release\MAXForge.pdb
+P:\OAI\Agent\MAXForge\MAXForge\obj\x86\Release\MAXForge.MainForm.resources
+P:\OAI\Agent\MAXForge\MAXForge\obj\x86\Release\MAXForge.Properties.Resources.resources
+P:\OAI\Agent\MAXForge\MAXForge\obj\x86\Release\MAXForge.csproj.GenerateResource.Cache
+P:\OAI\Agent\MAXForge\MAXForge\obj\x86\Release\MAXForge.exe
+P:\OAI\Agent\MAXForge\MAXForge\obj\x86\Release\MAXForge.pdb

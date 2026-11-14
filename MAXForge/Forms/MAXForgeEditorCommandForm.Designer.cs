@@ -1,0 +1,125 @@
+namespace MAXForge.Forms
+{
+    partial class MAXForgeEditorCommandForm
+    {
+        private System.ComponentModel.IContainer components = null;
+        #region Windows Form Designer generated code
+        private void InitializeComponent()
+        {
+            this.components = new System.ComponentModel.Container();
+            this.findLabel = new System.Windows.Forms.Label();
+            this.replaceLabel = new System.Windows.Forms.Label();
+            this.lineLabel = new System.Windows.Forms.Label();
+            this.findText = new MAXForge.Controls.MAXForgeTextBox();
+            this.replaceText = new MAXForge.Controls.MAXForgeTextBox();
+            this.lineNumber = new MAXForge.Controls.MAXForgeNumericUpDown();
+            this.matchCase = new MAXForge.Controls.MAXForgeCheckBox();
+            this.findButton = new MAXForge.Controls.MAXForgeButton();
+            this.replaceButton = new MAXForge.Controls.MAXForgeButton();
+            this.replaceAllButton = new MAXForge.Controls.MAXForgeButton();
+            this.goButton = new MAXForge.Controls.MAXForgeButton();
+            this.closeButton = new MAXForge.Controls.MAXForgeButton();
+            this.resultLabel = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.lineNumber)).BeginInit();
+            this.SuspendLayout();
+            this.findLabel.Location = new System.Drawing.Point(12, 15);
+            this.findLabel.Size = new System.Drawing.Size(70, 22);
+            this.findLabel.Text = "Find:";
+            this.replaceLabel.Location = new System.Drawing.Point(12, 49);
+            this.replaceLabel.Size = new System.Drawing.Size(70, 22);
+            this.replaceLabel.Text = "Replace:";
+            this.findText.Location = new System.Drawing.Point(90, 12);
+            this.findText.Size = new System.Drawing.Size(320, 24);
+            this.findText.TabIndex = 0;
+            this.replaceText.Location = new System.Drawing.Point(90, 46);
+            this.replaceText.Size = new System.Drawing.Size(320, 24);
+            this.replaceText.TabIndex = 1;
+            this.matchCase.Location = new System.Drawing.Point(90, 80);
+            this.matchCase.Size = new System.Drawing.Size(160, 24);
+            this.matchCase.Text = "Match case";
+            this.matchCase.TabIndex = 2;
+            this.findButton.Location = new System.Drawing.Point(12, 115);
+            this.findButton.Size = new System.Drawing.Size(120, 28);
+            this.findButton.Text = "Find next";
+            this.findButton.TabIndex = 3;
+            this.findButton.Click += new System.EventHandler(this.FindClicked);
+            this.replaceButton.Location = new System.Drawing.Point(148, 115);
+            this.replaceButton.Size = new System.Drawing.Size(120, 28);
+            this.replaceButton.Text = "Replace";
+            this.replaceButton.TabIndex = 4;
+            this.replaceButton.Click += new System.EventHandler(this.ReplaceClicked);
+            this.replaceAllButton.Location = new System.Drawing.Point(284, 115);
+            this.replaceAllButton.Size = new System.Drawing.Size(126, 28);
+            this.replaceAllButton.Text = "Replace all";
+            this.replaceAllButton.TabIndex = 5;
+            this.replaceAllButton.Click += new System.EventHandler(this.ReplaceAllClicked);
+            this.lineLabel.Location = new System.Drawing.Point(12, 163);
+            this.lineLabel.Size = new System.Drawing.Size(70, 22);
+            this.lineLabel.Text = "Line:";
+            this.lineNumber.Location = new System.Drawing.Point(90, 160);
+            this.lineNumber.Size = new System.Drawing.Size(100, 24);
+            this.lineNumber.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            this.lineNumber.Maximum = new decimal(new int[] { 10000000, 0, 0, 0 });
+            this.lineNumber.Value = new decimal(new int[] { 1, 0, 0, 0 });
+            this.lineNumber.TabIndex = 6;
+            this.goButton.Location = new System.Drawing.Point(202, 158);
+            this.goButton.Size = new System.Drawing.Size(66, 28);
+            this.goButton.Text = "Go";
+            this.goButton.TabIndex = 7;
+            this.goButton.Click += new System.EventHandler(this.GoClicked);
+            this.closeButton.Location = new System.Drawing.Point(284, 158);
+            this.closeButton.Size = new System.Drawing.Size(126, 28);
+            this.closeButton.Text = "Close";
+            this.closeButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.closeButton.TabIndex = 8;
+            this.closeButton.Click += new System.EventHandler(this.CloseClicked);
+            this.resultLabel.Location = new System.Drawing.Point(12, 202);
+            this.resultLabel.Size = new System.Drawing.Size(398, 28);
+            this.resultLabel.Text = "Generated preview is read-only.";
+            this.BackColor = System.Drawing.Color.FromArgb(41, 43, 46);
+            this.ForeColor = System.Drawing.Color.FromArgb(228, 230, 232);
+            this.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.ClientSize = new System.Drawing.Size(426, 238);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.MaximizeBox = false;
+            this.MinimizeBox = false;
+            this.ShowInTaskbar = false;
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            this.CancelButton = this.closeButton;
+            this.AcceptButton = this.findButton;
+            this.Text = "Find";
+            this.Controls.Add(this.findLabel);
+            this.Controls.Add(this.replaceLabel);
+            this.Controls.Add(this.findText);
+            this.Controls.Add(this.replaceText);
+            this.Controls.Add(this.matchCase);
+            this.Controls.Add(this.findButton);
+            this.Controls.Add(this.replaceButton);
+            this.Controls.Add(this.replaceAllButton);
+            this.Controls.Add(this.lineLabel);
+            this.Controls.Add(this.lineNumber);
+            this.Controls.Add(this.goButton);
+            this.Controls.Add(this.closeButton);
+            this.Controls.Add(this.resultLabel);
+            ((System.ComponentModel.ISupportInitialize)(this.lineNumber)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+        #endregion
+        private System.Windows.Forms.Label findLabel;
+        private System.Windows.Forms.Label replaceLabel;
+        private System.Windows.Forms.Label lineLabel;
+        private MAXForge.Controls.MAXForgeTextBox findText;
+        private MAXForge.Controls.MAXForgeTextBox replaceText;
+        private MAXForge.Controls.MAXForgeNumericUpDown lineNumber;
+        private MAXForge.Controls.MAXForgeCheckBox matchCase;
+        private MAXForge.Controls.MAXForgeButton findButton;
+        private MAXForge.Controls.MAXForgeButton replaceButton;
+        private MAXForge.Controls.MAXForgeButton replaceAllButton;
+        private MAXForge.Controls.MAXForgeButton goButton;
+        private MAXForge.Controls.MAXForgeButton closeButton;
+        private System.Windows.Forms.Label resultLabel;
+    }
+}

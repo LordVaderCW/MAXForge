@@ -1,0 +1,1908 @@
+﻿File	Line	Column	Severity	Code	Message
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	255	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	255	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	255	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	255	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	260	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	260	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	260	46	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	260	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	265	25	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	265	25	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	265	27	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	265	27	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	278	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	278	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	278	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	278	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	284	25	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	284	25	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	284	27	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	284	27	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	286	22	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	286	22	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	286	24	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	286	24	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	300	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	300	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	300	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	300	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	340	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	340	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	340	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	340	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	343	38	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	343	38	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	343	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	343	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	424	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	424	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	424	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	424	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	437	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	437	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	437	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	437	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	444	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	444	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	444	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	444	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	475	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	475	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	475	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	475	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	486	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	486	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	486	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	486	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	523	150	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	523	150	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	523	152	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	523	152	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	524	145	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	524	145	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	524	147	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	524	147	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	525	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	525	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	525	79	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	525	79	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	541	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	541	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	541	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	541	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	574	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	574	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	574	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	574	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	600	21	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	600	21	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	600	23	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	600	23	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	602	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	602	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	602	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	602	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	616	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	616	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	616	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	616	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	620	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	620	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	620	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	620	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	621	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	621	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	621	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	621	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	627	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	627	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	627	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	627	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	628	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	628	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	628	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	628	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	647	81	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	647	81	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	647	83	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	647	83	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	648	101	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	648	101	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	648	103	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	648	103	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	652	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	652	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	652	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	652	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	663	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	663	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	663	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	663	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	687	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	687	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	687	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	687	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	705	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	705	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	705	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	705	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	713	113	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	713	113	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	713	115	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	713	115	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	716	112	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	716	112	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	716	114	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	716	114	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	738	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	738	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	738	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	738	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	743	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	743	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	743	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	743	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	767	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	767	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	767	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	767	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	779	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	779	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	779	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	779	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	782	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	782	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	782	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	782	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	798	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	798	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	798	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	798	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	803	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	803	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	803	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	803	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	830	81	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	830	81	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	830	83	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	830	83	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	853	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	853	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	853	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	853	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	859	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	859	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	859	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	859	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	910	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	910	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	910	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	910	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	923	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	923	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	923	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	923	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	935	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	935	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	935	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	935	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	940	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	940	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	940	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	940	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	944	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	944	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	944	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	944	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	949	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	949	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	949	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	949	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	957	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	957	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	957	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	957	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	981	83	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	981	83	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	981	85	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	981	85	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	988	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	988	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	988	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	988	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	992	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	992	80	Error	MXP002	Expected Colon.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	992	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	992	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	992	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	997	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	997	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	997	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	997	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1002	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1002	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1002	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1002	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1011	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1011	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1011	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1011	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1025	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1025	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1025	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1025	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1028	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1028	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1028	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1028	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1044	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1044	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1044	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1044	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1045	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1045	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1045	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1045	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1046	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1046	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1046	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1046	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1047	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1047	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1047	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1047	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1060	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1060	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1060	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1060	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1073	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1073	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1073	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1073	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1098	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1098	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1098	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1098	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1100	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1100	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1100	65	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1100	65	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1104	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1104	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1104	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1104	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1109	88	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1109	88	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1109	90	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1109	90	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1112	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1112	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1112	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1112	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1118	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1118	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1118	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1118	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1123	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1123	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1123	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1123	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1127	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1127	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1127	65	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1127	65	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1149	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1149	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1149	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1149	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1150	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1150	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1150	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1150	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1151	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1151	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1151	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1151	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1152	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1152	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1152	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1152	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1164	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1164	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1164	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1164	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1167	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1167	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1167	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1167	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1168	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1168	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1168	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1168	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1187	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1187	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1187	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1187	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1191	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1191	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1191	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1191	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1211	81	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1211	81	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1211	83	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1211	83	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1232	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1232	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1232	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1232	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1236	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1236	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1236	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1236	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1272	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1272	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1272	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1272	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1298	90	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1298	90	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1298	92	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1298	92	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1299	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1299	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1299	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1299	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1300	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1300	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1300	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1300	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1386	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1386	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1386	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1386	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1397	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1397	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1397	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1397	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1400	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1400	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1400	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1400	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1405	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1405	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1405	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1405	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1413	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1413	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1413	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1413	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1414	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1414	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1414	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1414	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1416	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1416	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1416	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1416	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1417	13	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1417	13	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1418	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1418	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1418	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1418	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1420	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1420	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1420	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1420	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1421	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1421	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1421	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1421	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1422	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1422	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1422	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1422	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1423	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1423	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1423	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1423	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1424	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1424	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1424	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1424	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1425	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1425	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1425	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1425	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1435	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1435	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1435	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1435	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1436	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1436	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1436	65	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1436	65	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1440	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1440	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1440	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1440	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1442	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1442	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1442	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1442	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1446	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1446	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1446	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1446	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1448	65	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1448	65	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1448	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1448	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1452	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1452	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1452	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1452	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1454	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1454	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1454	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1454	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1458	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1458	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1458	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1458	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1462	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1462	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1462	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1462	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1467	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1467	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1467	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1467	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1473	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1473	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1473	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1473	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1478	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1478	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1478	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1478	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1484	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1484	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1484	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1484	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1493	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1493	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1493	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1493	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1505	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1505	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1505	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1505	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1520	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1520	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1520	65	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1520	65	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1523	81	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1523	81	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1523	83	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1523	83	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1524	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1524	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1524	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1524	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1525	33	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1525	33	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1525	35	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1525	35	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1526	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1526	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1526	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1526	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1533	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1533	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1533	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1533	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1536	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1536	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1536	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1536	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1551	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1551	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1551	65	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1551	65	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1554	81	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1554	81	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1554	83	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1554	83	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1555	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1555	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1555	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1555	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1556	33	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1556	33	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1556	35	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1556	35	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1557	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1557	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1557	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1557	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1564	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1564	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1564	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1564	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1567	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1567	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1567	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1567	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1572	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1572	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1572	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1572	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1577	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1577	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1577	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1577	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1582	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1582	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1582	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1582	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1586	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1586	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1586	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1586	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1591	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1591	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1591	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1591	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1592	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1592	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1592	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1592	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1598	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1598	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1598	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1598	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1603	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1603	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1603	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1603	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1608	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1608	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1608	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1608	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1613	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1613	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1613	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1613	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1619	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1619	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1619	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1619	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1684	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1684	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1684	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1684	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1690	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1690	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1690	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1690	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1700	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1700	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1700	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1700	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1715	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1715	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1715	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1715	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1718	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1718	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1718	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1718	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1719	33	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1719	33	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1719	35	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1719	35	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1720	24	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1720	24	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1720	26	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1720	26	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1721	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1721	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1721	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1721	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1722	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1722	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1722	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1722	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1729	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1729	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1729	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1729	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1735	37	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1735	37	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1735	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1735	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1746	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1746	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1746	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1746	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1747	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1747	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1747	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1747	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1748	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1748	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1748	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1748	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1750	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1750	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1750	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1750	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1754	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1754	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1754	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1754	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1760	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1760	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1760	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1760	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1762	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1762	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1762	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1762	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1763	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1763	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1763	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1763	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1765	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1765	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1765	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1765	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1769	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1769	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1769	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1769	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1803	94	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1803	94	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1803	96	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1803	96	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1816	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1816	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1816	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1816	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1834	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1834	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1834	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1834	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1856	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1856	80	Error	MXP002	Expected Colon.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1856	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1856	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1856	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1857	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1857	80	Error	MXP002	Expected Colon.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1857	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1857	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1857	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1863	127	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1863	127	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1863	129	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1863	129	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1864	21	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1864	21	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1865	124	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1865	124	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1865	126	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1865	126	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1867	104	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1867	104	Error	MXP002	Expected Colon.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1867	104	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1867	104	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1867	106	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1868	115	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1868	115	Error	MXP002	Expected Colon.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1868	115	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1868	115	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1868	117	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1876	95	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1876	95	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1876	97	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1876	97	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1906	112	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1906	112	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1906	114	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1906	114	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1913	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1913	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1913	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1913	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1945	117	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1945	117	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1945	119	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	1945	119	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2000	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2000	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2000	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2000	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2002	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2002	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2002	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2002	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2003	6	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2003	6	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2004	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2004	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2004	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2004	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2019	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2019	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2019	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2019	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2025	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2025	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2025	79	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2025	79	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2035	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2035	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2035	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2035	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2041	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2041	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2041	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2041	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2053	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2053	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2053	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2053	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2068	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2068	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2068	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2068	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2074	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2074	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2074	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2074	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2080	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2080	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2080	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2080	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2086	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2086	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2086	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2086	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2092	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2092	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2092	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2092	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2098	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2098	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2098	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2098	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2104	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2104	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2104	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2104	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2110	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2110	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2110	79	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2110	79	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2116	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2116	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2116	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2116	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2122	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2122	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2122	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2122	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2128	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2128	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2128	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2128	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2134	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2134	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2134	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2134	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2140	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2140	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2140	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2140	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2146	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2146	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2146	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2146	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2152	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2152	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2152	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2152	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2158	81	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2158	81	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2158	83	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2158	83	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2164	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2164	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2164	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2164	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2176	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2176	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2176	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2176	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2182	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2182	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2182	79	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2182	79	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2188	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2188	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2188	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2188	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2194	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2194	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2194	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2194	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2200	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2200	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2200	79	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2200	79	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2206	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2206	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2206	79	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2206	79	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2212	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2212	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2212	79	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2212	79	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2218	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2218	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2218	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2218	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2224	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2224	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2224	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2224	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2230	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2230	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2230	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2230	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2236	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2236	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2236	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2236	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2242	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2242	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2242	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2242	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2248	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2248	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2248	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2248	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2254	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2254	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2254	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2254	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2272	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2272	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2272	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2272	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2278	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2278	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2278	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2278	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2284	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2284	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2284	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2284	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2323	93	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2323	93	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2323	95	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2323	95	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2324	65	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2324	65	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2324	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2324	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2325	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2325	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2325	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2325	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2329	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2329	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2329	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2329	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2330	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2330	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2330	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2330	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2337	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2337	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2337	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2337	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2338	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2338	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2338	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2338	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2344	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2344	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2344	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2344	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2374	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2374	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2374	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2374	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2375	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2375	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2375	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2375	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2376	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2376	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2376	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2376	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2377	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2377	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2377	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2377	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2380	94	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2380	94	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2380	96	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2380	96	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2381	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2381	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2381	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2381	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2387	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2387	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2387	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2387	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2393	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2393	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2393	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2393	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2404	38	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2404	38	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2404	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2404	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2407	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2407	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2407	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2407	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2413	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2413	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2413	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2413	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2424	36	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2424	36	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2424	38	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2424	38	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2447	65	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2447	65	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2447	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2447	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2501	25	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2501	25	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2501	27	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2501	27	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2502	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2502	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2502	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2502	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2503	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2503	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2503	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2503	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2504	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2504	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2504	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2504	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2505	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2505	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2505	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2505	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2506	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2506	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2506	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2506	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2509	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2509	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2509	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2509	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2510	25	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2510	25	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2510	27	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2510	27	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2542	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2542	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2542	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2542	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2551	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2551	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2551	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2551	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2552	31	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2552	31	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2552	33	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2552	33	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2553	22	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2553	22	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2553	24	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2553	24	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2554	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2554	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2554	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2554	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2555	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2555	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2555	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2555	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2557	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2557	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2557	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2557	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2558	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2558	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2558	46	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2558	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2561	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2561	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2561	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2561	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2562	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2562	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2562	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2562	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2565	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2565	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2565	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2565	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2574	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2574	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2574	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2574	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2575	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2575	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2575	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2575	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2578	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2578	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2578	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2578	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2591	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2591	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2591	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2591	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2595	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2595	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2595	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2595	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2597	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2597	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2597	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2597	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2668	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2668	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2668	84	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2668	84	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2687	105	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2687	105	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2687	107	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2687	107	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2696	125	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2696	125	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2696	127	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2696	127	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2704	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2704	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2704	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2704	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2729	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2729	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2729	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2729	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2743	175	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2743	175	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2743	177	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2743	177	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2749	100	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2749	100	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2749	102	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2749	102	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2750	188	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2750	188	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2750	190	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2750	190	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2751	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2751	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2751	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2751	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2753	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2753	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2753	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2753	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2754	86	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2754	86	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2754	88	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2754	88	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2755	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2755	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2755	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2755	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2770	97	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2770	97	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2770	99	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2770	99	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2776	46	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2776	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2776	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2776	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2781	38	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2781	38	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2781	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2781	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2782	36	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2782	36	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2782	38	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2782	38	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2823	112	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2823	112	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2823	114	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2823	114	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2842	117	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2842	117	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2842	119	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2842	119	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2851	128	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2851	128	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2851	130	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2851	130	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2858	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2858	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2858	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2858	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2874	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2874	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2874	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2874	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2885	37	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2885	37	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2885	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2885	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2886	35	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2886	35	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2886	37	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_export.ms	2886	37	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	864	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	864	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	864	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	864	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	874	93	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	874	93	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	874	95	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	874	95	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	875	46	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	875	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	875	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	875	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	876	130	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	876	130	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	876	132	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	876	132	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	877	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	877	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	877	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	877	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	879	92	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	879	92	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	879	94	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	879	94	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	880	130	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	880	130	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	880	132	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	880	132	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	881	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	881	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	881	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	881	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	882	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	882	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	882	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	882	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	884	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	884	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	884	46	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	884	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	885	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	885	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	885	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	885	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	886	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	886	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	886	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	886	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	888	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	888	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	888	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	888	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	889	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	889	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	889	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	889	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	890	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	890	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	890	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_import.ms	890	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	68	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	68	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	68	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	68	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	106	113	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	106	113	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	106	115	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	106	115	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	122	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	122	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	122	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	122	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	135	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	135	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	135	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	135	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	168	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	168	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	168	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	168	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	170	32	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	170	32	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	170	34	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	170	34	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	173	35	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	173	35	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	173	37	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	173	37	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	178	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	178	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	178	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	178	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	180	32	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	180	32	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	180	34	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	180	34	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	183	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	183	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	183	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	183	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	194	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	194	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	194	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	194	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	204	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	204	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	204	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	204	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	217	127	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	217	127	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	217	129	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	217	129	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	223	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	223	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	223	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	223	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	234	119	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	234	119	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	234	121	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	234	121	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	235	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	235	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	235	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	235	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	248	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	248	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	248	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	248	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	258	117	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	258	117	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	258	119	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	258	119	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	259	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	259	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	259	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	259	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	272	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	272	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	272	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	272	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	277	122	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	277	122	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	277	124	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	277	124	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	278	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	278	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	278	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	278	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	294	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	294	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	294	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	294	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	319	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	319	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	319	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	319	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	325	113	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	325	113	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	325	115	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	325	115	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	326	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	326	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	326	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	326	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	333	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	333	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	333	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	333	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	352	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	352	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	352	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	352	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	356	116	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	356	116	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	356	118	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	356	118	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	357	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	357	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	357	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	357	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	366	128	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	366	128	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	366	130	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	366	130	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	367	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	367	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	367	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	367	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	390	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	390	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	390	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	390	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	413	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	413	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	413	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	413	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	423	106	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	423	106	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	423	108	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	423	108	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	424	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	424	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	424	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	424	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	441	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	441	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	441	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	441	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	445	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	445	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	445	84	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	445	84	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	446	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	446	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	446	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	446	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	462	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	462	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	462	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	462	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	467	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	467	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	467	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	467	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	468	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	468	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	468	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	468	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	483	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	483	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	483	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	483	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	489	106	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	489	106	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	489	108	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	489	108	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	490	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	490	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	490	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	490	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	500	133	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	500	133	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	500	135	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	500	135	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	501	67	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	501	67	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	501	69	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	501	69	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	518	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	518	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	518	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	518	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	547	125	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	547	125	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	547	127	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	547	127	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	548	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	548	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	548	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	548	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	572	142	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	572	142	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	572	144	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	572	144	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	578	141	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	578	141	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	578	143	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	578	143	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	602	138	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	602	138	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	602	140	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	602	140	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	608	137	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	608	137	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	608	139	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	608	139	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	628	142	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	628	142	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	628	144	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	628	144	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	634	141	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	634	141	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	634	143	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	634	143	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	646	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	646	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	646	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	646	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	662	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	662	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	662	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	662	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	674	153	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	674	153	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	674	155	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	674	155	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	682	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	682	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	682	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	682	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	714	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	714	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	714	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	714	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	731	129	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	731	129	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	731	131	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	731	131	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	737	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	737	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	737	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	737	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	756	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	756	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	756	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	756	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	781	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	781	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	781	82	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	781	82	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	794	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	794	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	794	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	794	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	809	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	809	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	809	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	809	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	850	98	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	850	98	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	850	100	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	850	100	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	851	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	851	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	851	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	851	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	868	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	868	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	868	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	868	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	874	124	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	874	124	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	874	126	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	874	126	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	875	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	875	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	875	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	875	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	896	112	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	896	112	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	896	114	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	896	114	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	897	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	897	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	897	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	897	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	912	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	912	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	912	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	912	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	916	95	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	916	95	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	916	97	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	916	97	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	917	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	917	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	917	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	917	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	930	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	930	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	930	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	930	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	954	142	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	954	142	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	954	144	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	954	144	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	961	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	961	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	961	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	961	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	974	47	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	974	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	974	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	974	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1006	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1006	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1006	80	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1006	80	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1010	123	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1010	123	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1010	125	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1010	125	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1011	117	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1011	117	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1011	119	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1011	119	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1014	46	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1014	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1014	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1014	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1027	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1027	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1027	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1027	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1119	126	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1119	126	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1119	128	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1119	128	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1164	77	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1164	77	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1164	79	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1164	79	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1168	72	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1168	72	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1168	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1168	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1228	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1228	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1228	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1228	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1232	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1232	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1232	70	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1232	70	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1248	117	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1248	117	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1248	119	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1248	119	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1252	112	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1252	112	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1252	114	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1252	114	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1269	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1269	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1269	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1269	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1345	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1345	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1345	68	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1345	68	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1348	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1348	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1348	63	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1348	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1431	54	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1431	54	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1431	56	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1431	56	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1458	88	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1458	88	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1458	90	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1458	90	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1459	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1459	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1459	66	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1459	66	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1500	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1500	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1500	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1500	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1509	59	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1509	59	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1509	61	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1509	61	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1523	71	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1523	71	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1523	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1523	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1535	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1535	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1535	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1535	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1537	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1537	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1537	57	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_fn_sanity.ms	1537	57	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	216	118	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	216	118	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	216	120	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	216	120	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	233	100	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	233	100	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	233	102	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	233	102	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	237	107	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	237	107	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	237	109	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	237	109	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	248	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	248	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	248	46	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	248	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	276	62	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	276	62	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	276	64	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	276	64	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	281	87	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	281	87	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	281	89	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	281	89	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	282	160	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	282	160	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	282	162	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	282	162	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	283	38	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	283	38	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	283	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	283	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	285	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	285	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	285	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	285	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	286	73	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	286	73	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	286	75	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	286	75	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	287	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	287	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	287	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	287	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	292	160	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	292	160	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	292	162	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	292	162	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	317	35	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	317	35	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	317	37	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	317	37	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	318	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	318	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	318	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	318	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	319	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	319	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	319	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	319	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	385	101	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	385	101	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	385	103	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	385	103	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	386	38	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	386	38	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	386	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	386	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	387	49	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	387	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	387	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	387	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	388	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	388	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	388	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	388	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	389	34	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	389	34	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	389	36	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	389	36	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	390	34	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	390	34	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	390	36	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	390	36	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	391	46	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	391	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	391	48	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	391	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	392	40	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	392	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	392	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\aurora_helper_base.ms	392	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nwmax_scalewiz.ms	117	51	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nwmax_scalewiz.ms	117	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nwmax_scalewiz.ms	117	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nwmax_scalewiz.ms	117	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nwmax_scalewiz.ms	123	34	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nwmax_scalewiz.ms	123	34	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nwmax_scalewiz.ms	123	36	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nwmax_scalewiz.ms	123	36	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_cryomesh.ms	42	91	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_cryomesh.ms	42	91	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_cryomesh.ms	42	93	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_cryomesh.ms	42	93	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	204	74	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	204	74	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	204	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	204	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	214	91	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	214	91	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	214	93	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	214	93	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	215	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	215	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	215	46	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	215	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	216	128	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	216	128	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	216	130	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	216	130	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	217	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	217	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	217	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	217	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	219	90	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	219	90	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	219	92	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	219	92	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	220	128	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	220	128	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	220	130	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	220	130	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	221	58	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	221	58	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	221	60	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	221	60	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	222	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	222	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	222	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	222	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	224	42	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	224	42	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	224	44	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	224	44	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	225	76	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	225	76	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	225	78	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	225	78	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	226	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	226	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	226	45	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	226	45	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	228	41	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	228	41	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	228	43	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	228	43	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	229	37	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	229	37	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	229	39	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	229	39	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	230	50	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	230	50	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	230	52	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_mapper.ms	230	52	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_minimap_maker.ms	393	27	Error	MXP002	Expected an identifier.
+scripts\NWmax\nw_ie_inc\nx_minimap_maker.ms	393	30	Error	MXP002	Expected a MAX command.
+scripts\NWmax\nw_ie_inc\nx_minimap_maker.ms	393	30	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_minimap_maker.ms	393	30	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_texturelib.ms	96	176	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_texturelib.ms	96	176	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_texturelib.ms	96	178	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_texturelib.ms	96	178	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_texturelib.ms	182	33	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_texturelib.ms	182	33	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_texturelib.ms	182	35	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_texturelib.ms	182	35	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_texturelibmaker.ms	93	33	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_texturelibmaker.ms	93	33	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_texturelibmaker.ms	93	35	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_texturelibmaker.ms	93	35	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_tvertdisplacer.ms	99	53	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_tvertdisplacer.ms	99	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_tvertdisplacer.ms	99	55	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_tvertdisplacer.ms	99	55	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_tvertdisplacer.ms	105	36	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_tvertdisplacer.ms	105	36	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\nw_ie_inc\nx_tvertdisplacer.ms	105	38	Error	MXP002	Expected an expression.
+scripts\NWmax\nw_ie_inc\nx_tvertdisplacer.ms	105	38	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	654	63	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	654	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	654	65	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	654	65	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	660	46	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	660	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	660	48	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	660	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	1056	63	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	1056	63	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	1056	65	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	1056	65	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	1062	46	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	1062	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	1062	48	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_ramaker.ms	1062	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	91	47	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	91	47	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	91	49	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	91	49	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	97	30	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	97	30	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	97	32	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	97	32	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	126	51	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	126	51	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	126	53	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	126	53	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	127	25	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	127	25	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	127	27	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	127	27	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	128	25	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	128	25	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	128	27	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	128	27	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	129	25	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	129	25	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	129	27	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	129	27	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	133	46	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	133	46	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	133	48	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	133	48	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	136	38	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	136	38	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	136	40	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	136	40	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	141	29	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	141	29	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	141	31	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	141	31	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	152	25	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	152	25	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	152	27	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	152	27	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	153	36	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	153	36	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	153	38	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	153	38	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	154	34	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	154	34	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	154	36	Error	MXP002	Expected an expression.
+scripts\NWmax\ramaker\nwmax_skindumper.ms	154	36	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\TileSlicer\tile-slicer.ms	556	16	Error	MXP002	Expected an identifier.
+scripts\NWmax\TileSlicer\tile-slicer.ms	556	19	Error	MXP002	Expected a MAX command.
+scripts\NWmax\TileSlicer\tile-slicer.ms	556	19	Error	MXP002	Expected an expression.
+scripts\NWmax\TileSlicer\tile-slicer.ms	556	19	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\TileSlicer\tile-slicer.ms	751	23	Error	MXP002	Expected an identifier.
+scripts\NWmax\TileSlicer\tile-slicer.ms	751	26	Error	MXP002	Expected a MAX command.
+scripts\NWmax\TileSlicer\tile-slicer.ms	751	26	Error	MXP002	Expected an expression.
+scripts\NWmax\TileSlicer\tile-slicer.ms	751	26	Warning	MXP003	Unsupported or misplaced token retained in source.
+scripts\NWmax\TileSlicer\tile-slicer.ms	752	23	Error	MXP002	Expected an identifier.
+scripts\NWmax\TileSlicer\tile-slicer.ms	752	26	Error	MXP002	Expected a MAX command.
+scripts\NWmax\TileSlicer\tile-slicer.ms	752	26	Error	MXP002	Expected an expression.
+scripts\NWmax\TileSlicer\tile-slicer.ms	752	26	Warning	MXP003	Unsupported or misplaced token retained in source.

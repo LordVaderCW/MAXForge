@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MaxForgeProject formatVersion="3">
+  <Name>LinkedFilesDemo</Name>
+  <GenerateCreateDialog>False</GenerateCreateDialog><Sources entry="main.ms" active="main.ms">
+    <File path="main.ms" encoding="base64-utf8">ZmlsZUluICJsaWIvdG9vbHMubXMiCgpyb2xsb3V0IG1haW5QYW5lbCAiTWFpbiIKKAogICAgYnV0dG9uIHJ1biAiUnVuIiBwb3M6WzEyLDEyXSB3aWR0aDoxODAgaGVpZ2h0OjI4CiAgICBvbiBydW4gcHJlc3NlZCBkbyBmb3JtYXQgIk1haW4gcGFuZWwgcmVhZHkuXG4iCikKCmxvY2FsIHRvb2xzV2luZG93ID0gbmV3Um9sbG91dEZsb2F0ZXIgIkxpbmtlZCBGaWxlcyBEZW1vIiAyNjAgMzYwCmFkZFJvbGxvdXQgbWFpblBhbmVsIHRvb2xzV2luZG93CmFkZFJvbGxvdXQgaGVscGVyUGFuZWwgdG9vbHNXaW5kb3cgcm9sbGVkVXA6ZmFsc2U=</File>
+    <File path="lib/tools.ms" encoding="base64-utf8">cm9sbG91dCBoZWxwZXJQYW5lbCAiVG9vbHMiCigKICAgIGNoZWNrYnV0dG9uIHRvZ2dsZSAiRW5hYmxlZCIgcG9zOlsxMiwxMl0gd2lkdGg6MTgwIGhlaWdodDoyOCBjaGVja2VkOnRydWUKICAgIHByb2dyZXNzYmFyIHByb2dyZXNzIHBvczpbMTIsNTJdIHdpZHRoOjE4MCBoZWlnaHQ6MTYgdmFsdWU6NzUKICAgIG9uIHRvZ2dsZSBjaGFuZ2VkIHN0YXRlIGRvIGZvcm1hdCAiRW5hYmxlZDogJVxuIiBzdGF0ZQop</File>
+  </Sources>
+</MaxForgeProject>

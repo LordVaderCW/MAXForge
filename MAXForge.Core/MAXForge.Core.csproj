@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{A09D69BE-7A24-45A7-A7DF-A2210BE0BE51}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MAXForge.Core</RootNamespace>
+    <AssemblyName>MAXForge.Core</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="MaxScriptAPI\ApiMetadata.cs" />
+    <Compile Include="MaxScriptAPI\ApiCatalogMerger.cs" />
+    <Compile Include="Runtime\MaxInstallation.cs" />
+    <Compile Include="Runtime\DiscoveryModels.cs" />
+    <Compile Include="Runtime\DiscoveryScript.cs" />
+    <Compile Include="Runtime\DiscoveryPayloadReader.cs" />
+    <Compile Include="Runtime\IsolatedBatchProcess.cs" />
+    <Compile Include="Runtime\MaxDiscoveryService.cs" />
+    <Compile Include="Runtime\DiscoveryCatalogConverter.cs" />
+    <Compile Include="Runtime\DiscoveryReportStorage.cs" />
+    <Compile Include="Runtime\DiscoveryCache.cs" />
+    <Compile Include="Language\SourceText.cs" />
+    <Compile Include="Language\RolloutSourceProjection.cs" />
+    <Compile Include="Language\FloaterSourceProjection.cs" />
+    <Compile Include="Language\SyntaxToken.cs" />
+    <Compile Include="Language\MaxScriptLexer.cs" />
+    <Compile Include="Language\SyntaxNode.cs" />
+    <Compile Include="Language\MaxScriptParser.cs" />
+    <Compile Include="Language\MaxScriptParser.Structures.cs" />
+    <Compile Include="Language\MaxScriptParser.Contexts.cs" />
+    <Compile Include="Language\MaxScriptParser.ChangeHandlers.cs" />
+    <Compile Include="Language\SemanticModel.cs" />
+    <Compile Include="Language\LanguageAnalysis.cs" />
+    <Compile Include="MaxScriptAPI\BuiltInApiCatalog.cs" />
+    <EmbeddedResource Include="MaxScriptAPI\BuiltInCatalog.xml">
+      <LogicalName>MAXForge.Core.MaxScriptAPI.BuiltInCatalog.xml</LogicalName>
+    </EmbeddedResource>
+    <Compile Include="MaxScriptAPI\ApiRegistry.cs" />
+    <Compile Include="MaxScriptAPI\ApiCatalogStorage.cs" />
+    <Compile Include="MAXForgeControlDefinition.cs" />
+    <Compile Include="MAXForgeProject.cs" />
+    <Compile Include="ProjectSources.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MAXForgeRollout.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

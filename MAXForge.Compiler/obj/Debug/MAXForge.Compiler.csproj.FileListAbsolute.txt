@@ -1,0 +1,7 @@
+H:\MAXForge\MAXForge.Compiler\bin\Debug\MAXForge.Compiler.dll
+H:\MAXForge\MAXForge.Compiler\bin\Debug\MAXForge.Compiler.pdb
+H:\MAXForge\MAXForge.Compiler\obj\Debug\MAXForge.Compiler.dll
+H:\MAXForge\MAXForge.Compiler\obj\Debug\MAXForge.Compiler.pdb
+H:\MAXForge\MAXForge.Compiler\bin\Debug\MAXForge.Core.dll
+H:\MAXForge\MAXForge.Compiler\bin\Debug\MAXForge.Core.pdb
+H:\MAXForge\MAXForge.Compiler\obj\Debug\MAXForge.Compiler.csprojResolveAssemblyReference.cache
